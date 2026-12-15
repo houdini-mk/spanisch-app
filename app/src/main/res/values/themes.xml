@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Spanisch" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+    <color name="bg">#12130F</color>
+    <color name="icon_bg">#F2B632</color>
+</resources>

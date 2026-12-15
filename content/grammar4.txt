@@ -1,0 +1,274 @@
+## gerundio | B1 | Verben | Gerundium oder Infinitiv
+R: Gerundium sagt **wie** oder **während**: *Aprendo español leyendo noticias.* Formen: *hablando, comiendo, leyendo, diciendo, durmiendo, pidiendo*.
+R: Nach Präpositionen steht der **Infinitiv**, nie das Gerundium: *antes de salir, sin decir nada, después de comer*.
+R: Als Subjekt oder Objekt: Infinitiv: *Fumar es malo. Me gusta nadar.*
+R: *al* + Infinitiv heißt „beim, als“: *Al llegar, llamé.*
+F: Das Gerundium beschreibt kein Substantiv: nicht *una caja conteniendo libros*, sondern *que contiene*.
+B en: Hier täuscht Englisch: *without saying* = *sin decir*, *I like swimming* = *me gusta nadar*.
+E: Salió corriendo sin despedirse. = Er lief hinaus, ohne sich zu verabschieden.
+c Después de ___, dimos un paseo. | comer | comiendo | comido # Nach Präposition: Infinitiv.
+c Aprendió ruso ___ películas. | viendo | ver | visto # Art und Weise: Gerundium.
+c ___ es bueno para la salud. | Nadar | Nadando | Nadado # Subjekt: Infinitiv.
+c Se fue sin ___ nada. | decir | diciendo | dicho # sin + Infinitiv.
+c Al ___ la noticia, se puso a llorar. | oír | oyendo | oído # al + Infinitiv.
+t Estoy ___ un libro sobre Bolívar. (leer) | leyendo # i wird zwischen Vokalen y.
+t Pasó la noche ___ en el sofá. (dormir) | durmiendo # o wird u.
+t Antes de ___ la decisión, piénsalo bien. (tomar) | tomar # Präposition: Infinitiv.
+f Me gusta {viajando>viajar} en tren. # gustar + Infinitiv.
+f Gracias por {viniendo>venir}. # Präposition: Infinitiv.
+f Entró cantando en la cocina. # Art und Weise: richtig.
+d Ich lerne, indem ich Zeitungen lese. (aprender, periódicos) | Aprendo leyendo periódicos # „indem“: Gerundium.
+d Er ging, ohne zu bezahlen. (irse, indefinido) | Se fue sin pagar # sin + Infinitiv.
+
+## cambio | B2 | Verben | werden: ponerse, hacerse, volverse, quedarse
+R: *ponerse* + Adjektiv: vorübergehend, körperlich oder emotional: *ponerse rojo, nervioso, enfermo*.
+R: *volverse* + Adjektiv: Wesensänderung, oft ungewollt: *volverse loco, desconfiado*.
+R: *hacerse* + Substantiv/Adjektiv: gewollte oder allmähliche Entwicklung, Beruf, Ideologie: *hacerse médico, rico, budista*.
+R: *llegar a ser*: nach langem Weg: *llegó a ser presidenta*. *quedarse*: Zustand als Folge: *quedarse ciego, solo, dormido*. *convertirse en* + Substantiv: sich verwandeln in.
+F: Für „werden“ als Zukunft steht Futuro, nie eines dieser Verben.
+B fr: *devenir* muss hier je nach Art der Änderung aufgeteilt werden.
+E: Se puso nerviosa cuando la llamaron, pero llegó a ser una gran actriz. = Sie wurde nervös, als man sie aufrief, aber sie wurde eine große Schauspielerin.
+c Cuando me vio, ___ rojo. | se puso | se hizo | llegó a ser # Kurzfristig: ponerse.
+c Tras el accidente ___ sordo. | se quedó | se puso | se hizo # Bleibende Folge: quedarse.
+c Después de años de trabajo, ___ directora del museo. | llegó a ser | se puso | se quedó # Ergebnis eines langen Wegs.
+c Mi primo ___ vegetariano el año pasado. | se hizo | se puso | se quedó # Eigene Entscheidung: hacerse.
+c El pueblo ___ en un destino turístico. | se convirtió | se hizo | se puso # convertirse en.
+t Con la fama ___ muy arrogante. (volverse, indefinido) | se volvió # Wesensänderung.
+t No ___ triste, todo se arreglará. (ponerse, tú, imperativo) | te pongas # Verneinter Imperativ.
+t En aquella crisis muchos ___ sin trabajo. (quedarse, indefinido) | se quedaron # Folge: quedarse sin.
+f Se {hizo>puso} enfermo durante el viaje. # Gesundheit: ponerse enfermo.
+f La niña se {convirtió>hizo} amiga de mi hija. # hacerse amigo de; convertirse braucht en.
+f Se volvió loco de tanto leer. # Don Quijote lässt grüßen: richtig.
+d Sie wurde Anwältin. (hacerse) | Se hizo abogada / Ella se hizo abogada # Beruf: hacerse.
+
+## relativos | B2 | Satzbau | que, quien, el que, lo que, cuyo
+R: **que** passt fast immer, für Personen und Sachen. Nach Präposition steht meist der Artikel dabei: *la casa **en la que** vivo*, *el amigo **con el que** (con quien) hablé*.
+R: **lo que** heißt „was, das was“: *No entiendo lo que dices.* **lo cual** bezieht sich auf den ganzen Satz davor.
+R: **cuyo/-a/-os/-as** heißt „dessen, deren“ und richtet sich nach dem Besitz: *un autor **cuyas** novelas me encantan*.
+R: *donde* für Orte; *quien* nur für Personen.
+F: *que* fällt nie weg: *el libro que leo*, anders als *the book I'm reading*.
+B fr: *ce que* = *lo que*, *dont* = *del que* oder *cuyo*.
+E: La empresa para la que trabajo está en Valencia. = Die Firma, für die ich arbeite, ist in Valencia.
+c La chica con ___ hablaste es mi prima. | la que | que | cual # Präposition + Artikel + que.
+c No me gusta ___ has dicho. | lo que | que | el que # „was“: lo que.
+c Es un escritor ___ libros se venden en todo el mundo. | cuyos | cuyo | de que # Richtet sich nach libros.
+c El hotel ___ dormimos era horrible. | donde | que | quien # Ort: donde oder en el que.
+c El libro ___ me prestaste es buenísimo. | que | lo que | quien # Einfaches que.
+t Llegó tarde, lo ___ me molestó mucho. (relativo) | cual / que # Bezug auf den ganzen Satz.
+t Un país ___ capital está a 3600 metros es Bolivia. (cuyo) | cuya # Richtet sich nach capital.
+t La razón por ___ ___ me fui es sencilla. (zwei Wörter) | la que / la cual # razón ist feminin.
+f Esa es la persona {que te hablé>de la que te hablé}. # hablar de verlangt die Präposition.
+f {Que>Lo que} necesito es dormir. # „Was ich brauche“: lo que.
+f Quien busca, encuentra. # Sprichwort mit quien: richtig.
+d Ich verstehe nicht, was du sagst. (tú) | No entiendo lo que dices / No entiendo lo que estás diciendo # lo que.
+d Das ist das Haus, in dem ich geboren wurde. (nacer) | Esta es la casa en la que nací / Esta es la casa donde nací / Esa es la casa en la que nací / Esa es la casa donde nací / Es la casa en la que nací / Es la casa donde nací # Ort mit Präposition oder donde.
+
+## comparacion | B1 | Satzbau | Vergleiche und Superlative
+R: *más / menos … que*; vor Zahlen **de**: *más de cien*. Gleichheit: *tan* + Adjektiv + *como*, *tanto/-a/-os/-as* + Substantiv + *como*.
+R: Unregelmäßig: *mejor, peor, mayor, menor*. Superlativ mit **de**: *la ciudad más grande **del** mundo*.
+R: Vor ganzen Sätzen *de lo que*: *Es más difícil de lo que pensaba.*
+R: *cuanto más …, más …*: je mehr, desto mehr. *-ísimo*: äußerst.
+F: „Besser als“ ist *mejor que*, nie *más mejor*.
+B fr: *plus de cent* = *más de cien*, *aussi … que* = *tan … como*.
+E: Cuanto más leo, menos tele veo. = Je mehr ich lese, desto weniger sehe ich fern.
+c Madrid es ___ grande que Sevilla. | más | tan | tanto # Ungleichheit.
+c Tengo ___ libros como tú. | tantos | tan | tanto # Vor Substantiv im Plural.
+c Es la mejor película ___ año. | del | que el | en el # Superlativ mit de.
+c Vinieron más ___ doscientas personas. | de | que | como # Vor Zahlen: de.
+c El examen fue más fácil ___ esperaba. | de lo que | que | como # Vor ganzem Satz.
+t Mi hermana no es ___ alta como yo. (so) | tan # tan + Adjektiv + como.
+t ___ más practicas, mejor juegas. (je) | Cuanto # cuanto más, mejor.
+t Esta sopa está ___. (muy buena, -ísimo) | buenísima # Angleichung.
+f Este libro es {más mejor>mejor} que el otro. # mejor ist schon Komparativ.
+f Es el río más largo {en>de} España. # Superlativ mit de.
+f Hace tanto calor como ayer. # calor ist Substantiv: richtig.
+d Es war schwieriger, als ich dachte. (ser, pensar) | Fue más difícil de lo que pensaba / Era más difícil de lo que pensaba / Fue más difícil de lo que pensé # de lo que vor Satz.
+d Ich habe nicht so viel Geld wie du. (tú) | No tengo tanto dinero como tú # tanto + Substantiv.
+
+## articulos | B1 | Substantive | Artikel: wann ja, wann nein
+R: Allgemeines und Abstraktes **mit** Artikel: *La vida es corta. Me gusta el café.* Wochentage mit *el*: *el lunes*. Körperteile mit Artikel statt Possessiv: *Me lavo las manos.*
+R: **Ohne** Artikel: Beruf und Nationalität nach *ser* (*Es médico*), aber mit Attribut *Es un buen médico*; vor *otro, medio, cierto*: *otra cerveza*, nicht *una otra*.
+R: Feminine Wörter mit betontem a- nehmen im Singular *el/un*: *el agua fría, un arma blanca*, Plural *las aguas*.
+R: **lo** + Adjektiv: das …: *lo bueno, lo importante*.
+B fr: *un autre* verleitet zu *un otro*. Im Spanischen fällt der Artikel weg.
+E: Lo peor es que el agua está fría. = Das Schlimmste ist, dass das Wasser kalt ist.
+c Mi madre es ___ abogada. | — | una | la # Beruf ohne Artikel.
+c ¿Me traes ___ cerveza, por favor? (noch eins) | otra | una otra | la otra una # otro ohne unbestimmten Artikel.
+c ___ agua de esta fuente no es potable. | El | La | Lo # Betontes a-.
+c ___ importante es participar. | Lo | El | La # lo + Adjektiv.
+c Me duele ___ cabeza. | la | mi | una # Körperteil mit Artikel.
+t Nos vemos ___ viernes a las ocho. (artículo) | el # Wochentag mit Artikel.
+t El agua está muy ___. (frío) | fría # agua bleibt feminin.
+t ___ dinero no da la felicidad. (artículo) | El # Allgemeine Aussage.
+f Es {un>} médico en un hospital de Cádiz. # Beruf ohne Attribut: kein Artikel.
+f He esperado {una media>media} hora. # medio ohne unbestimmten Artikel.
+f Tiene mucha hambre. # hambre ist feminin: richtig.
+d Das Gute ist, dass wir Zeit haben. | Lo bueno es que tenemos tiempo # lo + Adjektiv.
+d Ich wasche mir die Hände. | Me lavo las manos / Me estoy lavando las manos / Estoy lavándome las manos # Artikel statt Possessiv.
+
+## genero | B1 | Substantive | Genus: el problema, la mano
+R: Griechische Wörter auf -ma sind meist maskulin: *el problema, el sistema, el tema, el clima, el idioma, el programa*. Auch *el mapa, el día, el planeta*.
+R: Feminin: *la mano, la foto, la moto, la radio*; Endungen *-ción, -dad, -tud, -umbre*: *la costumbre*.
+R: Bedeutungswechsel: *el capital* Geld, *la capital* Hauptstadt; *el orden* Ordnung, *la orden* Befehl; *el cura* Priester, *la cura* Heilung; *el policía* Polizist, *la policía* Polizei.
+F: *-aje* ist maskulin: *el viaje, el mensaje, el garaje*.
+B fr: Abweichend: *la couleur* ist *el color*, *la fleur* ist *la flor*, *le lait* ist *la leche*, *la dent* ist *el diente*, *le nez* ist *la nariz*.
+B ru: *la sal* ist wie *соль* feminin, aber *el problema* ist maskulin, *проблема* feminin.
+E: El problema es que la radio no funciona. = Das Problem ist, dass das Radio nicht funktioniert.
+c ___ clima de Galicia es húmedo. | El | La | Lo # -ma: maskulin.
+c Tienes ___ manos frías. | las | los | unos # la mano.
+c Quito es ___ capital de Ecuador. | la | el | lo # Hauptstadt: la capital.
+c ___ capital de la empresa asciende a dos millones de euros. | El | La | Lo # Geldkapital: el capital.
+c ___ leche está en la nevera. | La | El | Lo # Anders als le lait.
+t Es un tema muy ___. (complicado) | complicado # el tema.
+t Es una costumbre muy ___. (antiguo) | antigua # -umbre: feminin.
+t El general dio ___ orden de atacar. (artículo) | la # Befehl: la orden.
+f Me gusta {la color>el color} de tu camisa. # Anders als la couleur.
+f {La>El} viaje fue muy largo. # -aje: maskulin.
+f He sacado unas fotos preciosas. # la foto: richtig.
+d Die Sprache ist kein Problem. (idioma) | El idioma no es un problema / El idioma no es ningún problema / El idioma no es problema # Beide auf -ma und maskulin.
+
+## adjetivos | B1 | Substantive | Stellung der Adjektive: un gran hombre
+R: Normal steht das Adjektiv **hinter** dem Substantiv und unterscheidet: *una casa blanca*.
+R: Davor steht es wertend oder mit anderer Bedeutung: *un viejo amigo* (seit langem), *un amigo viejo* (alt); *un gran hombre* (großartig), *un hombre grande* (groß); *un pobre hombre* (bedauernswert), *un hombre pobre* (arm); *mi antigua casa* (ehemalig), *una casa antigua* (alt).
+R: Verkürzung vor maskulinem Singular: *buen, mal, primer, tercer, algún, ningún*. *gran* vor beiden Genera.
+B fr: *un ancien élève* = *un antiguo alumno*, *un pauvre homme* = *un pobre hombre*.
+E: Es un buen amigo y un gran jugador. = Er ist ein guter Freund und ein großartiger Spieler.
+c Cervantes fue un ___ escritor. | gran | grande | grandes # Vor dem Substantiv: gran.
+c Hoy hace muy ___ tiempo. | mal | malo | mala # Verkürzt vor maskulinem Singular.
+c Vivo en el ___ piso. | tercer | tercero | tercera # Verkürzt.
+c Es una ___ profesora: todos aprenden con ella. | buena | buen | bueno # Keine Kürzung im Femininum.
+c Antes daba clase aquí: es mi ___ profesor. | antiguo | viejo | grande # Ehemalig: antiguo davor.
+t No tengo ___ problema con eso. (ninguno) | ningún # Verkürzt.
+t Fue una ___ sorpresa. (grande) | gran # gran auch vor feminin.
+t Es su ___ novela. (primero) | primera # Keine Kürzung im Femininum.
+f Es un {bueno>buen} jugador de ajedrez. # Vor maskulinem Singular: buen.
+f ¿Tienes {alguno>algún} consejo para mí? # algún vor maskulinem Substantiv.
+f Es un hombre pobre, pero feliz. # Ohne Geld: nachgestellt, richtig.
+d Sie ist eine großartige Frau. | Es una gran mujer / Ella es una gran mujer # gran davor.
+
+## negacion | B1 | Satzbau | nadie, nada, ninguno, tampoco
+R: Steht das Verneinungswort **nach** dem Verb, braucht es *no* davor: *No viene nadie.* Steht es davor, entfällt *no*: *Nadie viene.*
+R: *ninguno/ninguna* steht fast nur im Singular: *No tengo ningún amigo allí.*
+R: *tampoco* ist „auch nicht“; *ni … ni* weder noch; *ni siquiera* nicht einmal; *ya no* nicht mehr; *todavía no* noch nicht.
+R: *alguien/alguno* in Bejahung und Frage.
+B ru: Die doppelte Verneinung kennst du: *никто не пришёл* = *no vino nadie*.
+B fr: *moi non plus* = *yo tampoco*, *ne … plus* = *ya no*.
+E: No he visto a nadie y tampoco he oído nada. = Ich habe niemanden gesehen und auch nichts gehört.
+c No vino ___ a la reunión. | nadie | alguien | alguno # Nach no: nadie.
+c —No me gusta el calor. —A mí ___. | tampoco | también | no también # Auch nicht: tampoco.
+c No tengo ___ duda. | ninguna | alguna | ningunas # Singular und vor dem Substantiv.
+c ¿Conoces a ___ en Montevideo? | alguien | algo | alguno # Frage: alguien.
+c ___ vivo en Madrid, me mudé en mayo. | Ya no | Todavía no | Tampoco # Nicht mehr.
+t No quiero ___, gracias. (nichts) | nada # Doppelte Verneinung.
+t No habla ___ francés ni alemán. (weder) | ni # ni … ni.
+t Ni ___ me saludó. (nicht einmal) | siquiera # ni siquiera.
+f {Nadie no>Nadie} sabe la respuesta. # nadie vor dem Verb: ohne no.
+f Yo {también no>tampoco} lo sé. # Auch nicht: tampoco.
+f Nunca he estado en Chile. # nunca davor: richtig ohne no.
+d Niemand hat angerufen. (perfecto o indefinido) | No ha llamado nadie / Nadie ha llamado / No llamó nadie / Nadie llamó # Zwei Stellungen.
+d Ich rauche nicht mehr. | Ya no fumo / No fumo más # ya no.
+
+## verbos-prep | B2 | Präpositionen | Verben mit fester Präposition
+R: **de**: *depender de, acordarse de, darse cuenta de, enamorarse de, quejarse de, tratar de* (versuchen), *encargarse de*.
+R: **en**: *pensar en* (denken an), *confiar en, insistir en, consistir en, fijarse en*. **con**: *soñar con, contar con, casarse con, encontrarse con*.
+R: **a**: *acostumbrarse a, dedicarse a, negarse a, atreverse a, parecerse a, renunciar a, jugar a*. **por**: *preocuparse por, interesarse por, luchar por, optar por*.
+F: Ohne Präposition: *buscar algo, esperar a alguien* (nur a personal), *escuchar algo, pedir algo*.
+B fr: *penser à* = *pensar en*, *rêver de* = *soñar con*, *dépendre de* = *depender de*.
+B ru: *зависеть от* = *depender de*, *мечтать о* = *soñar con*, *надеяться на* = *confiar en*.
+E: Todo depende de ti, cuenta conmigo. = Alles hängt von dir ab, zähl auf mich.
+c Anoche soñé ___ una isla. | con | de | en # soñar con.
+c Pienso mucho ___ mi futuro. | en | a | de # pensar en.
+c El precio depende ___ la temporada. | de | en | a # depender de.
+c No me acostumbro ___ este horario. | a | con | de # acostumbrarse a.
+c Mi hermana se casó ___ un peruano. | con | a | de # casarse con.
+t No me di cuenta ___ error. (Präposition + el) | del # darse cuenta de + el.
+t Se dedica ___ la importación de café. | a # dedicarse a.
+t El plan consiste ___ bajar los precios. | en # consistir en.
+t Insistió ___ pagar la cuenta. | en # insistir en.
+f Estoy buscando {por>} mis llaves. # buscar ohne Präposition.
+f Juan se enamoró {con>de} una arquitecta. # enamorarse de.
+f Se negó a firmar el contrato. # negarse a: richtig.
+d Es hängt vom Wetter ab. | Depende del tiempo # depender de + el.
+d Ich denke an dich. (tú) | Pienso en ti / Estoy pensando en ti # pensar en.
+
+## pares | B1 | Wortwahl | saber/conocer, pedir/preguntar, llevar/traer
+R: *saber* Fakten und Können (*sé nadar*); *conocer* Personen, Orte, Werke. *pedir* bitten, bestellen; *preguntar* fragen.
+R: *llevar* hinbringen (weg vom Sprecher), *traer* herbringen. *ir* und *venir* ebenso: *¡Ya voy!* „Ich komme!“
+R: *tomar/coger* nehmen; *quitar* wegnehmen; *sacar* herausnehmen. *quedar* sich verabreden; *encontrar* finden.
+L: *coger* ist in Spanien alltäglich, in weiten Teilen Lateinamerikas vulgär. Dort sagt man *tomar* oder *agarrar*.
+B fr: *savoir* und *connaître*, *demander* steht für beides: *pedir* und *preguntar*.
+B ru: *уметь* = *saber* + Infinitiv, *просить* = *pedir*, *спрашивать* = *preguntar*.
+E: No sé dónde está, pero conozco bien el barrio. = Ich weiß nicht, wo es ist, aber ich kenne das Viertel gut.
+c ¿___ tocar la guitarra? (tú) | Sabes | Conoces | Entiendes # Können als Fertigkeit: saber.
+c ¿___ Buenos Aires? (tú) | Conoces | Sabes | Puedes # Ort: conocer.
+c Voy a ___ la cuenta al camarero. | pedir | preguntar | demandar # Um etwas bitten.
+c Me ___ si estaba casado. | preguntó | pidió | demandó # Fragen.
+c Cuando vengas a mi casa, ___ una botella de vino. | trae | lleva | quita # Herbringen: traer.
+t —¡La comida está lista! —¡Ya ___! (kommen, yo) | voy # Bewegung zum Angesprochenen: ir.
+t Te ___ al aeropuerto en coche. (bringen, yo, presente) | llevo # Hinbringen: llevar.
+t No ___ quién ganó el partido. (yo, wissen) | sé # Faktum: saber.
+f Yo no {sé>conozco} a tu novia. # Person: conocer.
+f Le {pregunté>pedí} un favor. # Um etwas bitten: pedir.
+f Le pregunté la hora. # Nach der Uhrzeit fragen: richtig.
+d Kannst du schwimmen? (tú, habilidad) | ¿Sabes nadar? # Fertigkeit: saber.
+
+## conectores | B2 | Satzbau | sino, pero, sin embargo, ya que
+R: **pero** aber; **sino** sondern nach Verneinung: *No es azul, sino verde.* Vor konjugiertem Verb **sino que**: *No salió, sino que se quedó.*
+R: Gegensatz: *sin embargo, no obstante, en cambio*. Grund: *porque, ya que, puesto que, como* (am Satzanfang), *debido a* + Substantiv.
+R: Folge: *por eso, por lo tanto, así que, de modo que*. Ergänzung: *además, incluso*.
+F: *como* als „da, weil“ steht nur vorn: *Como llovía, nos quedamos.* Mit Subjuntivo ist es eine Drohung: *Como llegues tarde…*
+B ru: *pero* und *sino* trennen wie *но* und *а*: *не синий, а зелёный* = *no azul, sino verde*.
+E: No quiero té, sino café; sin embargo, no hay. = Ich will keinen Tee, sondern Kaffee; es gibt jedoch keinen.
+c No es francés, ___ belga. | sino | pero | sino que # Sondern: sino.
+c Es caro, ___ muy bueno. | pero | sino | aunque que # Aber: pero.
+c No lo compró, ___ lo alquiló. | sino que | sino | pero que # Vor konjugiertem Verb.
+c ___ no tenía dinero, volví a pie. | Como | Porque | Debido a # Grund am Satzanfang: como.
+c El vuelo se canceló ___ la niebla. | debido a | ya que | porque # Vor Substantiv: debido a.
+t Estudió mucho; ___ embargo, suspendió. | sin # sin embargo.
+t Llovía, ___ ___ cogimos un taxi. (also, zwei Wörter) | así que # Folge.
+t No solo habla ruso, ___ también francés. | sino # no solo … sino también.
+f No quiero dormir, {pero>sino} salir. # Sondern nach Verneinung.
+f Llegamos tarde {a causa>a causa de} la nieve. # a causa de + Substantiv.
+f Ya que estás aquí, ayúdame. # „Da du schon da bist“: richtig.
+d Er ist nicht mein Bruder, sondern mein Cousin. | No es mi hermano, sino mi primo / No es mi hermano sino mi primo / Él no es mi hermano, sino mi primo # sino.
+
+## tildes | B1 | Rechtschreibung | Akzente, die den Sinn ändern
+R: Regel: Endet ein Wort auf Vokal, -n oder -s, wird die vorletzte Silbe betont, sonst die letzte. Ausnahmen tragen einen Akzent: *inglés, árbol, música*.
+R: Unterscheidend: *sí* ja, *si* wenn; *tú* du, *tu* dein; *él* er, *el* der; *más* mehr; *sé* ich weiß, *se* sich; *dé* gib, *de* von; *mí* mir, *mi* mein; *té* Tee, *te* dich; *aún* noch, *aun* sogar.
+R: Fragewörter mit Akzent, auch indirekt: *No sé dónde está.* *por qué* warum, *porque* weil, *el porqué* der Grund.
+R: Im Verb entscheidet er die Person: *hablo* ich spreche, *habló* er sprach; *cantara* und *cantará*.
+F: Im Plural verschwindet er oft: *canción, canciones*; *inglés, ingleses*. Und er erscheint: *joven, jóvenes*.
+E: No sé si él sabe por qué te llamé. = Ich weiß nicht, ob er weiß, warum ich dich angerufen habe.
+c ¿___ no viniste ayer? | Por qué | Porque | Porqué # Frage: por qué.
+c No fui ___ estaba enfermo. | porque | por qué | porqué # Weil: porque.
+c ___ hermano trabaja con mi padre. | Tu | Tú | Tù # Dein: tu ohne Akzent.
+c Ayer mi madre ___ dos horas. | trabajó | trabajo | trabaja # 3. Person Indefinido.
+c No sé ___ vive. | dónde | donde | dondé # Indirekte Frage: Akzent.
+t Solo ___ que no sé nada. (saber, yo) | sé # sé mit Akzent.
+t Este regalo es para ___. (mir) | mí # Nach Präposition: mí.
+t Las ___ de Bad Bunny hablan de Puerto Rico. (canción, plural) | canciones # Plural ohne Akzent.
+t Los ___ votan menos. (joven, plural) | jóvenes # Plural mit Akzent.
+f ¿Quieres un {te>té} con limón? # Tee: té mit Akzent.
+f {Si>Sí}, claro que voy. # Ja: sí.
+f Aún no ha llegado. # aún = noch: richtig.
+d Warum sagst du nichts? (tú) | ¿Por qué no dices nada? # Frage mit Akzent, doppelte Verneinung.
+
+## america | B2 | Wortwahl | Spanisch in Lateinamerika: vos, ustedes, Wortschatz
+R: In ganz Lateinamerika ersetzt **ustedes** das *vosotros*: *¿Ustedes vienen?* Verb in der 3. Person Plural.
+R: **Voseo** (Argentinien, Uruguay, Paraguay, Teile Mittelamerikas): *vos tenés, vos sos, vos podés*; Imperativ *vení, decí, tomá*.
+R: Wortschatz Spanien / Lateinamerika: *coche / carro, auto; ordenador / computadora; móvil / celular; patata / papa; zumo / jugo; piso / departamento, apartamento; conducir / manejar; gafas / lentes, anteojos*.
+R: Das Indefinido ersetzt oft das Perfecto: *Ya comí.* Das *recién* heißt dort „gerade erst“: *Recién llegué.*
+F: *ahorita* ist in Mexiko dehnbar: von „sofort“ bis „irgendwann“.
+E: ¿Vos sos argentino? ¿Y ustedes, de dónde son? = Bist du Argentinier? Und ihr, woher seid ihr?
+c (Colombia) Chicos, ¿___ quieren jugo? | ustedes | vosotros | vos # ustedes statt vosotros.
+c (Argentina) Vos ___ razón. | tenés | tienes | tenéis # Voseo: tenés.
+c (México) Se me descargó el ___. | celular | móvil | ordenador # Handy: celular.
+c (Argentina) ___ mañana a casa, hacemos un asado. | Vení | Ven | Venid # Imperativ mit vos.
+c «Papa» en Perú es lo que en España se llama ___. | patata | zumo | piso # Kartoffel.
+t (Argentina) Vos ___ muy amable. (ser, presente) | sos # vos sos.
+t En España se dice «conducir»; en México, ___. | manejar # Auto fahren.
+t En España se dice «zumo»; en Chile, ___. | jugo # Saft.
+f (España) ¿{Ustedes vienen>Vosotros venís} al cine, chicos? # Unter Freunden in Spanien: vosotros.
+f (Uruguay) ¿Vos {quieres>querés} mate? # Voseo: querés.
+f (Perú) Ya comí, gracias. # Indefinido mit ya: in Lateinamerika richtig.
+d Seid ihr Mexikaner? (Latinoamérica) | ¿Ustedes son mexicanos? / ¿Son ustedes mexicanos? / ¿Son mexicanos? # ustedes + 3. Person Plural.

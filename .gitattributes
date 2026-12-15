@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.mp3 binary
+*.jar binary
+*.keystore binary
+*.bat text eol=crlf

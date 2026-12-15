@@ -1,0 +1,211 @@
+## ser-estar | B1 | Verben | ser und estar
+R: **ser** sagt, was etwas ist: Identität, Herkunft, Beruf, Material, Uhrzeit, Eigenschaften. Auch *wo eine Veranstaltung stattfindet*.
+R: **estar** sagt, wie oder wo etwas gerade ist: Ort von Personen und Dingen, Zustand, Ergebnis einer Handlung (*está roto*), Verlaufsform.
+F: „Das Konzert ist im Stadion“ heißt *El concierto **es** en el estadio*. Findet etwas statt, steht ser.
+B fr: Französisch hat nur *être*; hilfreich ist die Herkunft: *estar* kommt wie *état* (Zustand) von lateinisch *stare*.
+B en: *estar* steckt in *state* und *status*.
+E: La reunión es en la segunda planta, pero la sala está cerrada. = Die Besprechung ist im zweiten Stock, aber der Raum ist geschlossen.
+E: Marta es muy tranquila, pero hoy está nerviosa. = Marta ist sehr ruhig, aber heute ist sie nervös.
+c La conferencia ___ en el salón de actos. | es | está | hay # Veranstaltungen finden statt: ser.
+c Los libros ___ encima de la mesa. | están | son | hay # Ort eines Gegenstands: estar.
+c Mi abuela ___ de Sevilla. | es | está | tiene # Herkunft: ser de.
+c La ventana ___ rota desde ayer. | está | es | ha # Ergebnis einer Handlung: estar + Partizip.
+c ¿Qué día ___ hoy? —Es martes. | es | está | hace # Datum und Wochentag: ser.
+t Cuando llegué, la tienda ya ___ cerrada. (ser/estar, imperfecto) | estaba # Zustand in der Vergangenheit: estaba.
+t Las llaves ___ de mi hermana. (ser/estar, presente) | son # Besitz: ser de.
+t Esta semana yo ___ de vacaciones. (ser/estar, presente) | estoy # estar de vacaciones ist eine feste Wendung.
+f La final {está>es} en Madrid el próximo sábado. # Die Final-Partie findet statt: ser.
+f Mi hermano {es>está} enfermo y no puede venir. # Vorübergehender Zustand: estar.
+f La mesa es de madera y está en la cocina. # Material mit ser, Ort mit estar: beides richtig.
+d Die Party ist bei Ana. | La fiesta es en casa de Ana / La fiesta es en la casa de Ana # Eine Party findet statt: ser.
+d Wir sind müde, aber zufrieden. | Estamos cansados, pero contentos / Estamos cansados pero contentos / Estamos cansadas, pero contentas / Estamos cansadas pero contentas # Zustände: estar.
+
+## ser-estar-adj | B1 | Verben | Adjektive, die mit ser und estar Verschiedenes bedeuten
+R: Manche Adjektive ändern ihre Bedeutung: *ser listo* klug, *estar listo* fertig; *ser aburrido* langweilig, *estar aburrido* gelangweilt; *ser rico* reich, *estar rico* lecker.
+R: *ser malo* schlecht, böse; *estar malo* krank oder verdorben. *ser verde* grün; *estar verde* unreif. *ser seguro* sicher, gefahrlos; *estar seguro* sich sicher sein. *ser consciente* sich bewusst sein; *estar consciente* bei Bewusstsein sein.
+F: „Ich bin langweilig“ oder „Mir ist langweilig“? *Soy aburrido* beschreibt deinen Charakter, *estoy aburrido* deinen Moment.
+B en: Derselbe Unterschied wie *boring* und *bored*.
+E: La película es aburrida y el público está aburrido. = Der Film ist langweilig und das Publikum langweilt sich.
+E: ¡Qué rica está la tortilla! = Wie gut die Tortilla schmeckt!
+c La sopa ___ muy rica, ¿me das la receta? | está | es | tiene # Geschmack: estar rico.
+c Su familia ___ rica: tiene tres hoteles. | es | está | hay # Reich: ser rico.
+c ¿___ lista? El taxi nos espera. | Estás | Eres | Tienes # Fertig: estar listo.
+c Mi sobrina ___ muy lista: aprendió a leer con cuatro años. | es | está | tiene # Klug: ser listo.
+c No comas ese plátano, todavía ___ verde. | está | es | hace # Unreif: estar verde.
+c No ___ seguro de que sea verdad. | estoy | soy | tengo # Sich einer Sache sicher sein: estar seguro.
+t Este barrio ___ muy seguro, puedes volver andando. (ser/estar, presente) | es # Gefahrlos: ser seguro.
+t El niño no tiene nada que hacer y ___ aburrido. (ser/estar, presente) | está # Gelangweilt: estar aburrido.
+t La leche ___ mala, huele fatal. (ser/estar, presente) | está # Verdorben: estar malo.
+f {Soy>Estoy} aburrido, vamos a hacer algo. # Gemeint ist die momentane Langeweile.
+f El herido {era>estaba} consciente cuando llegó la ambulancia. # Bei Bewusstsein: estar consciente.
+f Soy consciente de que es difícil. # Sich bewusst sein: ser consciente de. Richtig.
+d Der Vortrag war sehr langweilig. (conferencia) | La conferencia fue muy aburrida / La conferencia era muy aburrida # Eigenschaft: ser aburrido.
+
+## hay-estar | B1 | Verben | hay und estar
+R: **hay** führt Unbekanntes ein: vor *un/una*, Zahlen, *mucho*, *algún* und Substantiven ohne Artikel. Es bleibt immer im Singular: *había muchos problemas*.
+R: **estar** verortet Bekanntes: mit *el/la*, Possessivbegleitern und Eigennamen.
+F: In der Vergangenheit heißt es *hubo* oder *había* muchos accidentes, nie *hubieron* oder *habían*.
+B fr: *hay* entspricht *il y a*, und auch das bleibt immer gleich.
+E: Hay una farmacia en esta calle. La farmacia está al lado del banco. = In dieser Straße gibt es eine Apotheke. Die Apotheke ist neben der Bank.
+c ¿Dónde ___ la estación de autobuses? | está | hay | es # Bestimmter Artikel: estar.
+c ¿___ algún cajero por aquí cerca? | Hay | Está | Es # algún, unbekannt: hay.
+c En la reunión ___ muchas personas que no conocía. | había | habían | estaban # haber ist unpersönlich: immer Singular.
+c En el centro ___ tres museos. | hay | están | son # Zahl ohne Artikel: hay.
+c El Museo del Prado ___ en Madrid. | está | hay | tiene # Eigenname: estar.
+t Ayer ___ dos accidentes en la autopista. (haber, indefinido) | hubo # Immer Singular, auch bei zwei Unfällen.
+t Antes ___ un cine en esta plaza. (haber, imperfecto) | había # Früherer Zustand: había.
+t Mis padres ___ en el salón. (haber/estar, presente) | están # Bekannte Personen: estar.
+f {Habían>Había} muchos turistas en la playa. # haber als „es gibt“ steht nur im Singular.
+f En mi barrio {está>hay} un mercado muy bueno. # Unbestimmter Artikel: hay.
+f ¿Dónde hay un supermercado? # Unbestimmt, also hay. Richtig.
+d Es gab viele Probleme. | Había muchos problemas / Hubo muchos problemas # haber bleibt Singular.
+d Wo gibt es hier ein gutes Restaurant? | ¿Dónde hay un buen restaurante por aquí? / ¿Dónde hay un buen restaurante aquí? / ¿Dónde hay aquí un buen restaurante? # Unbestimmt: hay.
+
+## indef-imperf | B1 | Vergangenheit | Indefinido oder Imperfecto
+R: **Indefinido** erzählt, was geschah: abgeschlossene Handlungen, Abfolge, begrenzte Dauer (*viví tres años allí*).
+R: **Imperfecto** malt den Hintergrund: Beschreibung, Gewohnheit, laufende Handlung (*vivía cerca del mar*, *mientras cenábamos*).
+R: Typisch ist beides zusammen: *Dormía cuando sonó el teléfono.*
+F: Eine genaue Dauer (*durante dos horas*, *tres años*) verlangt meist Indefinido, auch wenn es lange gedauert hat.
+B fr: Fast deckungsgleich mit *passé composé* und *imparfait*: *je dormais quand le téléphone a sonné*.
+B ru: Ähnlich dem Aspekt: *читал* (Verlauf) entspricht oft *leía*, *прочитал* (Ergebnis) *leyó*. Aber Achtung: *Я читал два часа* ist im Spanischen *leí dos horas*, weil die Dauer begrenzt ist.
+E: Llovía y hacía frío, así que nos quedamos en casa. = Es regnete und war kalt, also blieben wir zu Hause.
+E: De pequeño jugaba al ajedrez todos los domingos. = Als Kind spielte ich jeden Sonntag Schach.
+c Mientras ___ la cena, sonó el timbre. | preparaba | preparé | he preparado # Laufende Handlung im Hintergrund: Imperfecto.
+c El año pasado ___ a Perú dos veces. | viajamos | viajábamos | viajaríamos # Gezählte, abgeschlossene Ereignisse: Indefinido.
+c De niño siempre ___ los veranos con mis abuelos. | pasaba | pasé | he pasado # Gewohnheit mit siempre: Imperfecto.
+c Viví en Lima durante cuatro años y luego ___ a Quito. | me mudé | me mudaba | me mudaré # Nächster Schritt der Erzählung: Indefinido.
+c La casa ___ vieja, pero tenía un jardín precioso. | era | fue | ha sido # Beschreibung: Imperfecto.
+t Cuando ___ a casa, mi hermano estaba viendo la tele. (yo, llegar) | llegué # Punktuelles Ereignis vor Hintergrund.
+t Ayer ___ dos horas seguidas. (nosotros, estudiar) | estudiamos # Begrenzte Dauer: Indefinido.
+t Antes la gente ___ más cartas que ahora. (escribir) | escribía # Frühere Gewohnheit.
+t ___ las tres de la madrugada cuando nos acostamos. (ser) | Eran # Uhrzeit in der Vergangenheit steht im Imperfecto.
+t De repente ___ un ruido en la escalera. (yo, oír) | oí # De repente kündigt ein Ereignis an.
+f Cuando {fui>era} pequeño, vivía en un pueblo. # Alter und Lebensphase als Hintergrund: Imperfecto.
+f La guerra {duraba>duró} tres años. # Abgeschlossene, gemessene Dauer.
+f Estaba leyendo cuando se fue la luz. # Verlauf plus Ereignis: richtig.
+d Ich war müde und ging nach Hause. | Estaba cansado y me fui a casa / Estaba cansada y me fui a casa / Estaba cansado y fui a casa / Estaba cansada y fui a casa # Zustand im Imperfecto, Handlung im Indefinido.
+
+## indef-significado | B1 | Vergangenheit | sabía und supe: Verben mit zwei Bedeutungen
+R: Einige Verben bedeuten im Indefinido etwas anderes: *sabía* ich wusste, *supe* ich erfuhr; *conocía* ich kannte, *conocí* ich lernte kennen.
+R: *podía* ich konnte grundsätzlich, *pude* es gelang mir; *no quería* ich wollte nicht, *no quise* ich weigerte mich; *tenía* ich hatte, *tuve* ich bekam oder hatte für begrenzte Zeit.
+B fr: Auch *j'ai su* heißt „ich erfuhr“, *je savais* „ich wusste“.
+B ru: Wie *знал* und *узнал*, *мог* und *смог*.
+E: Conocí a mi mujer en un torneo; ya conocía a su hermano. = Ich lernte meine Frau bei einem Turnier kennen; ihren Bruder kannte ich schon.
+c ___ la noticia ayer por la radio. | Supe | Sabía | Sé # Erfahren: Indefinido.
+c Yo ya ___ que ibas a venir, me lo dijo Ana. | sabía | supe | supiera # Wissen als Zustand: Imperfecto.
+c ¿Dónde os ___? —En la universidad. | conocisteis | conocíais | conocéis # Kennenlernen: Indefinido.
+c Tras varios intentos, por fin ___ abrir la puerta. | pude | podía | podré # Es gelang: Indefinido.
+c Se lo pedí tres veces, pero no ___ ayudarme. | quiso | quería | quisiera # Sich weigern: no quiso.
+t Anoche (yo) ___ que Pedro se había casado. (saber) | supe # Ich erfuhr.
+t No la saludé porque no la ___. (yo, conocer) | conocía # Ich kannte sie nicht.
+t La carretera estaba cortada y no (nosotros) ___ pasar. (poder) | pudimos # Es gelang nicht.
+f {Conocía>Conocí} a Luis en 2019 en una fiesta. # Kennenlernen zu einem Zeitpunkt.
+f Cuando vivía allí, conocía a todos los vecinos. # Dauerhaftes Kennen: richtig.
+d Wann hast du es erfahren? | ¿Cuándo lo supiste? / ¿Cuándo te enteraste? # Erfahren: supe oder enterarse.
+d Ich wollte anrufen, aber ich konnte nicht. (No Indefinido en la 1.ª parte) | Quería llamar, pero no pude / Quería llamar pero no pude / Quería llamarte, pero no pude # Absicht im Imperfecto, Misslingen im Indefinido.
+
+## perfecto-indef | B1 | Vergangenheit | Perfecto oder Indefinido
+R: In Spanien steht **Pretérito perfecto** (*he comido*), wenn der Zeitraum noch läuft: *hoy, esta semana, este año, ya, todavía no, alguna vez*.
+R: **Indefinido** (*comí*) steht bei abgeschlossenem Zeitraum: *ayer, la semana pasada, en 2019, hace dos días*.
+F: Der Gegenwartsbezug zählt, nicht wie lange es her ist. *Esta mañana he desayunado*, aber *anoche cené*.
+L: In weiten Teilen Lateinamerikas und in Galicien oder Asturien steht auch bei *hoy* das Indefinido: *Hoy comí tarde.*
+B en: Ähnlich wie *I have eaten* und *I ate*. Deutsch „ich habe gestern gegessen“ führt in die Irre.
+E: Este año he leído diez libros; el año pasado leí solo tres. = Dieses Jahr habe ich zehn Bücher gelesen, letztes Jahr nur drei.
+c Hoy ___ muchísimo. (España) | ha llovido | llovió | llovía # Der Tag läuft noch: Perfecto.
+c Ayer ___ con mi jefa. | hablé | he hablado | hablo # ayer: Indefinido.
+c ¿___ alguna vez en México? (España) | Has estado | Estuviste | Estabas # Lebenserfahrung bis heute: Perfecto.
+c Hace dos años ___ la carrera. | terminé | he terminado | terminaba # hace dos años: Indefinido.
+c Todavía no ___ los resultados. (España) | han publicado | publicaron | publicaban # todavía no: Perfecto.
+t En 1992 Barcelona ___ los Juegos Olímpicos. (organizar) | organizó # Jahreszahl: Indefinido.
+t Esta semana (nosotros) ___ mucho. (trabajar, España) | hemos trabajado # Die Woche läuft noch.
+t La semana pasada (yo) ___ una película argentina. (ver) | vi # Abgeschlossen; vi ohne Akzent.
+f El lunes pasado {he ido>fui} al médico. # el lunes pasado ist abgeschlossen.
+f Ya {he escribido>he escrito} el informe. # Unregelmäßiges Partizip: escrito.
+f Nunca he probado el ceviche. # Erfahrung bis heute: richtig.
+d Gestern habe ich einen Freund getroffen. (ver) | Ayer vi a un amigo # ayer verlangt Indefinido; a vor Personen.
+d Hast du schon gegessen? (tú, España) | ¿Ya has comido? / ¿Has comido ya? # ya: Perfecto.
+
+## pluscuam | B1 | Vergangenheit | Pluscuamperfecto: die Vorvergangenheit
+R: **había + Partizip** drückt aus, was vor einem anderen Zeitpunkt der Vergangenheit schon geschehen war.
+R: Unregelmäßige Partizipien: *abierto, dicho, escrito, hecho, muerto, puesto, resuelto, roto, visto, vuelto, cubierto*.
+F: Das Partizip nach *haber* bleibt unverändert, und nichts tritt dazwischen: *ya había llegado*, nicht *había ya llegado*.
+B fr: Wie *plus-que-parfait*, aber immer mit *haber*, nie mit *ser*, und ohne Angleichung.
+E: Cuando llegamos al cine, la película ya había empezado. = Als wir im Kino ankamen, hatte der Film schon angefangen.
+c Cuando llegué, todos se ___. | habían ido | han ido | iban # Vor meiner Ankunft: Pluscuamperfecto.
+c Me dijo que nunca ___ el mar. | había visto | ha visto | vea # Vor dem Zeitpunkt des Sagens.
+c No tenía hambre porque ya ___. | había comido | comía | he comido # Grund liegt davor.
+c La puerta estaba abierta: alguien la ___. | había abierto | había abrido | abría # Partizip: abierto.
+t Cuando llamaste, yo ya ___ los deberes. (hacer) | había hecho # Partizip hecho.
+t El banco cerró porque ___ mucho dinero. (perder) | había perdido # Ursache vor der Folge.
+t Nos contó que ___ el problema. (ellos, resolver) | habían resuelto # Partizip resuelto.
+t Hasta entonces (nosotros) nunca ___ en barco. (viajar) | habíamos viajado # Bis zu einem Zeitpunkt der Vergangenheit.
+f Las cartas que había {escritas>escrito} se perdieron. # Nach haber bleibt das Partizip unverändert.
+f Me di cuenta de que {he olvidado>había olvidado} las llaves. # Vor dem Bemerken: Vorvergangenheit.
+f Ya se había puesto el sol cuando salimos. # Richtig: Partizip puesto, se vor haber.
+d Als ich ankam, war der Zug schon abgefahren. (salir) | Cuando llegué, el tren ya había salido / Cuando llegué el tren ya había salido / El tren ya había salido cuando llegué # Immer haber, auch bei Bewegung.
+
+## por-para | B1 | Präpositionen | por und para
+R: **para** zeigt nach vorn: Zweck, Empfänger, Ziel, Frist, Meinung (*para mí*).
+R: **por** zeigt den Grund oder Weg: Ursache, Dauer, Durchqueren, Mittel, Tausch und Preis, Urheber im Passiv, *por la mañana*.
+F: Das deutsche „für“ führt oft zu *para*, aber bei Preis, Tausch und Dank steht *por*: *lo compré por 20 euros*, *gracias por todo*.
+B fr: *para* deckt einen Teil von *pour*, *por* den Rest von *pour* und ganz *par*: *pour toi* = *para ti*, *merci pour tout* = *gracias por todo*.
+B ru: *para* oft wie *для* oder *чтобы*, *por* wie *из-за*, *по* oder *за* (*заплатить за* = *pagar por*).
+E: Salimos por la tarde para llegar antes de la noche. = Wir brechen nachmittags auf, um vor der Nacht anzukommen.
+E: Lo hizo por amor, no para ganar dinero. = Er tat es aus Liebe, nicht um Geld zu verdienen.
+c Este regalo es ___ mi madre. | para | por | de # Empfänger: para.
+c Gracias ___ ayudarme con la mudanza. | por | para | de # Dank für etwas: por.
+c Necesito el informe ___ el viernes. | para | por | a # Frist: para.
+c Pagué 300 euros ___ esta bicicleta. | por | para | en # Preis, Tausch: por.
+c El tren pasa ___ Zaragoza. | por | para | a # Durchqueren: por.
+c Estudio español ___ trabajar en Chile. | para | por | a # Zweck: para + Infinitiv.
+c La novela fue escrita ___ Isabel Allende. | por | para | de # Urheber im Passiv: por.
+t Cancelaron el partido ___ la lluvia. (por/para) | por # Ursache.
+t ___ ser tan joven, juega muy bien al ajedrez. (por/para) | Para # Vergleich mit der Erwartung: „dafür, dass“.
+t Te llamo mañana ___ la mañana. (por/para) | por # Tageszeit: por la mañana.
+f Lo hice {para>por} ti, porque me lo pediste. # Beweggrund „deinetwegen“: por.
+f Salimos mañana {por>para} Barcelona. # Reiseziel: salir para.
+f Hablamos por teléfono durante una hora. # Mittel: richtig.
+d Für mich ist das sehr wichtig. | Para mí es muy importante / Para mí eso es muy importante / Para mí esto es muy importante / Eso es muy importante para mí / Esto es muy importante para mí / Es muy importante para mí # Meinung: para mí.
+d Wir sind wegen des Schnees zu spät gekommen. | Llegamos tarde por la nieve / Hemos llegado tarde por la nieve # Ursache: por.
+
+## a-personal | B1 | Präpositionen | a vor Personen
+R: Ist das direkte Objekt eine bestimmte Person oder ein Haustier, steht **a**: *Veo a Juan*, *Busco al médico*.
+R: Kein *a* bei Sachen, meist nach *tener* (*tengo dos hermanos*) und bei unbestimmten Personen (*busco un camarero*).
+R: *alguien, nadie, quien* verlangen immer *a*: *No conozco a nadie.*
+B ru: Auch im Russischen werden belebte Objekte markiert: *вижу Ивана*, aber *вижу дом*.
+E: Vi a tu hermana en el metro. = Ich habe deine Schwester in der U-Bahn gesehen.
+c Ayer vi ___ Carmen en el mercado. | a | — | en # Bestimmte Person als Objekt: a.
+c No conozco ___ nadie en esta ciudad. | a | — | de # nadie als Objekt: immer a.
+c Tengo ___ dos hermanas. | — | a | de # Nach tener kein a.
+c ¿___ quién estás esperando? | A | — | De # quién als Objekt: a.
+c Quiero mucho ___ mi perro. | a | — | por # Haustier: a.
+c Visitamos ___ el museo por la mañana. | — | a | en # Sache: kein a.
+t Voy a llamar ___ director. (a + el) | al # a + el wird zu al.
+t La policía detuvo ___ los ladrones. (Präposition) | a # Bestimmte Personen.
+f Estoy buscando {mi>a mi} hijo. # Bestimmte Person: a.
+f Escucho {a>} la radio todos los días. # Sache: kein a.
+f Necesitamos un traductor de ruso. # Unbestimmte Person, irgendeiner: ohne a, richtig.
+d Kennst du meine Eltern? (tú) | ¿Conoces a mis padres? # Personen: a.
+d Ich habe niemanden gesehen. | No he visto a nadie / No vi a nadie # nadie mit a und doppelter Verneinung.
+
+## objeto | B1 | Pronomen | Objektpronomen: lo, la, le, se lo
+R: Direktes Objekt: *me, te, lo/la, nos, os, los/las*. Indirektes Objekt: *me, te, le, nos, os, les*.
+R: Stehen beide zusammen, kommt das indirekte zuerst, und *le/les* wird vor *lo/la/los/las* zu **se**: *Se lo doy.*
+R: Vor dem konjugierten Verb; angehängt an Infinitiv, Gerundium und bejahten Imperativ: *dármelo, diciéndolo, dímelo*.
+F: Das indirekte Objekt wird im Spanischen meist verdoppelt: *Le di el libro **a Marta***.
+L: In Spanien sagt man für Männer oft *le* statt *lo* (*le vi*). Für eine männliche Person ist das anerkannt.
+B fr: Die Reihenfolge ist anders als bei *je le lui donne*: im Spanischen immer indirekt vor direkt, *se lo doy*.
+E: ¿Le has dado las llaves a Pablo? —Sí, se las he dado. = Hast du Pablo die Schlüssel gegeben? Ja, ich habe sie ihm gegeben.
+c ¿Le diste el dinero a Juan? —Sí, ___ di ayer. | se lo | le lo | lo le # le + lo wird se lo.
+c ¿Has visto mis gafas? —Sí, ___ he visto en la cocina. | las | les | los # gafas, feminin Plural, direkt.
+c ___ dije a mis padres que llegaría tarde. | Les | Los | Le # Indirekt, Plural.
+c Este libro es genial. Tienes que ___. | leerlo | lo leer | leerle # Angehängt an den Infinitiv.
+c Si tienes el número, ¡___! | dámelo | me lo da | damelo # Bejahter Imperativ: angehängt, mit Akzent.
+t Las cartas ya están listas. ¿___ ___ mandas tú a Eva? (le + las) | Se las # le vor las wird se.
+t Compré flores y ___ regalé a mi vecina. (ihr + sie) | se las # flores = las, vecina = se.
+t No encuentro a Marta. ¿Tú ___ has visto? (sie) | la # Direktes Objekt, feminin.
+f {Le lo>Se lo} explicaré mañana. # le + lo: se lo.
+f No {dímelo>me lo digas} ahora. # Verneinter Imperativ: Pronomen davor, Subjuntivo.
+f A Pedro le gusta el vino, pero hoy no lo bebe. # Verdopplung bei gustar, lo für vino: richtig.
+d Ich habe es ihr gesagt. | Se lo he dicho / Se lo dije / Se lo he dicho a ella / Se lo dije a ella # Indirekt vor direkt.
+d Kannst du es mir erklären? (tú) | ¿Puedes explicármelo? / ¿Me lo puedes explicar? # Beide Stellungen sind richtig.

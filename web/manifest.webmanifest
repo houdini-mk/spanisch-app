@@ -1,0 +1,12 @@
+{
+  "name": "Español: Spanisch B1 bis B2",
+  "short_name": "Español",
+  "description": "Spanisch halten und ausbauen: Grammatik, Wortschatz, Verbformen und jeden Tag Neues aus der Presse.",
+  "lang": "de",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#12130f",
+  "theme_color": "#12130f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

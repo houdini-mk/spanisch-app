@@ -1,0 +1,191 @@
+## gustar | B1 | Pronomen | gustar und ähnliche Verben
+R: Das, was gefällt, ist Subjekt; die Person steht im Dativ: *Me gusta el café. Me gustan los gatos.*
+R: Ebenso: *encantar, interesar, molestar, doler, faltar, parecer, apetecer, importar, costar, sobrar, preocupar*.
+F: Zur Betonung oder Klärung: *A mí me gusta*, *A Juan le gusta*. Das *me/le* darf dabei nicht fehlen.
+B ru: Gebaut wie *мне нравится*: *Мне нравятся кошки* = *Me gustan los gatos*.
+B fr: Wie *plaire* und *manquer*: *il me manque* = *me falta*.
+E: A mis padres les encanta viajar, pero les molestan los aeropuertos. = Meine Eltern reisen sehr gern, aber Flughäfen stören sie.
+c A mi hermano no ___ gustan las películas de terror. | le | se | lo # Person im Dativ: le.
+c Me ___ los problemas de ajedrez. | encantan | encanta | encanto # Subjekt Plural: encantan.
+c ¿A vosotros ___ interesa la política? | os | vos | les # vosotros: os.
+c Me ___ leer y cocinar. | gusta | gustan | gusto # Infinitive: Singular.
+c Después de correr me ___ las piernas. | duelen | duele | duelo # Subjekt: las piernas.
+t A Ana y a Luis ___ parece una buena idea. (Pronomen) | les # Dativ Plural.
+t Nos ___ dos jugadores para formar el equipo. (faltar, presente) | faltan # Subjekt ist dos jugadores.
+t A mí no me ___ que fumes aquí. (importar, presente) | importa # Ein que-Satz zählt als Singular.
+f {Yo gusto>Me gusta} mucho la comida mexicana. # gustar richtet sich nach dem, was gefällt.
+f A Marta {encanta>le encanta} bailar. # Das Dativpronomen ist Pflicht.
+f ¿Te apetece un café? # Richtig: Subjekt ist un café.
+d Uns interessieren Geschichte und Politik. | Nos interesan la historia y la política # Artikel bei allgemeinen Begriffen, Verb im Plural.
+d Meiner Mutter tut der Kopf weh. | A mi madre le duele la cabeza / Le duele la cabeza a mi madre # Dativ plus le, Körperteil mit Artikel.
+
+## reflexivos | B1 | Pronomen | irse, dormirse, se me olvidó
+R: Das Pronomen ändert oft die Bedeutung: *ir* gehen, *irse* weggehen; *dormir* schlafen, *dormirse* einschlafen; *quedar* sich verabreden, *quedarse* bleiben; *acordar* vereinbaren, *acordarse de* sich erinnern; *parecer* scheinen, *parecerse a* ähneln.
+R: Ungewolltes drückt **se + me/te/le + Verb** aus: *Se me cayó el vaso. Se nos olvidaron las llaves.* Das Verb richtet sich nach der Sache.
+F: Das deutsche „sich“ deckt sich nicht immer: „sich ändern“ ist meist *cambiar*, nicht *cambiarse*.
+B ru: Auch das Russische schiebt Ungewolltes von der Person weg: *мне не спится*, *у меня упал стакан*.
+E: Se me rompió el móvil y se me olvidó tu número. = Mir ist das Handy kaputtgegangen und ich habe deine Nummer vergessen.
+c Me aburría en la fiesta y ___ a las once. | me fui | fui | me iba # Weggehen: irse.
+c El niño ___ en el coche y no se despertó hasta Burgos. | se durmió | durmió | dormía # Einschlafen: dormirse.
+c Se me ___ las llaves en casa. | olvidaron | olvidó | olvidé # Subjekt: las llaves.
+c ¿___ de la profesora de francés? | Te acuerdas | Acuerdas | Recuerdas # acordarse de; recordar steht ohne de.
+c Este fin de semana (nosotros) vamos a ___ en casa. | quedarnos | quedar | quedarse # Bleiben: quedarse, zur Person passend.
+t A Laura se ___ cayó el café encima. (Pronomen) | le # Betroffene Person im Dativ.
+t Tu hermano ___ mucho a tu padre. (parecerse, presente) | se parece # Ähneln: parecerse a.
+t Lo siento, se nos ___ el tren. (escapar, indefinido) | escapó # Subjekt: el tren.
+f {Olvidé de>Me olvidé de} llamarte. # Entweder olvidé llamarte oder me olvidé de llamarte.
+f Ayer {quedé>me quedé} en casa todo el día. # Bleiben: quedarse.
+f Se me perdió la cartera en el metro. # Unabsichtlich: richtig.
+d Ich bin sofort eingeschlafen. (enseguida) | Me dormí enseguida / Me he dormido enseguida / Enseguida me dormí # dormirse.
+d Mir ist das Glas heruntergefallen. (vaso) | Se me cayó el vaso / Se me ha caído el vaso # se + me + Verb nach der Sache.
+
+## futuro-cond | B1 | Verben | Futuro und Condicional, auch für Vermutungen
+R: **Futuro**: Zukunft, Versprechen und *Vermutung über jetzt*: *Serán las cinco.* „Es wird wohl fünf sein.“
+R: **Condicional**: Höflichkeit, Ratschlag (*yo que tú, llamaría*), Hypothese und *Vermutung über früher*: *Serían las cinco.*
+R: Unregelmäßige Stämme gelten für beide: *tendr-, vendr-, pondr-, saldr-, podr-, sabr-, querr-, habr-, har-, dir-*.
+B fr: Wie *futur simple* und *conditionnel*; sogar die Vermutung gibt es: *ce sera Pierre* = *será Pedro*.
+E: No contesta, estará en el metro. = Er geht nicht ran, er ist wohl in der U-Bahn.
+E: Yo en tu lugar no diría nada. = Ich an deiner Stelle würde nichts sagen.
+c —¿Qué hora es? —No sé, ___ las diez. | serán | serían | sean # Vermutung über jetzt: Futuro.
+c Ayer no vino a clase. ___ enfermo. | Estaría | Estará | Esté # Vermutung über die Vergangenheit: Condicional.
+c Yo que tú ___ con ella antes de decidir. | hablaría | hablaré | hable # Ratschlag: Condicional.
+c ¿___ ayudarme un momento, por favor? | Podría | Podrá | Pudo # Höflichkeit.
+c Dijo que ___ más tarde. | vendría | venga | viniera # Zukunft aus Sicht der Vergangenheit: Condicional.
+t Mañana (nosotros) ___ los resultados. (saber, futuro) | sabremos # Stamm sabr-.
+t ¿Qué ___ tú en mi lugar? (hacer, condicional) | harías # Stamm har-.
+t El año que viene ___ más trenes. (haber, futuro) | habrá # Unpersönlich: Singular.
+t Me ___ vivir cerca del mar. (gustar, condicional) | gustaría # Wunsch.
+f {Teneré>Tendré} que irme pronto. # Unregelmäßiger Stamm tendr-.
+f Yo en tu lugar {aceptaré>aceptaría} la oferta. # Hypothetischer Rat: Condicional.
+f ¿Dónde estará Marta? # Frage mit Vermutung „Wo mag Marta sein?“: richtig.
+d Ich würde gern mehr reisen. | Me gustaría viajar más # gustar im Condicional.
+d Er wird wohl zu Hause sein. (futuro) | Estará en casa / Él estará en casa # Vermutung: Futuro.
+
+## imperativo | B1 | Verben | Imperativ, bejaht und verneint
+R: Bejaht *tú*: wie 3. Person Präsens (*habla, come*), acht Ausnahmen: *di, haz, ve, pon, sal, sé, ten, ven*. Bejaht *vosotros*: Infinitiv mit -d (*hablad, comed, id*).
+R: *usted/ustedes* und **alle verneinten Formen** nehmen den Subjuntivo: *hable, no hables, no habléis*.
+R: Pronomen: angehängt beim bejahten (*dímelo*), vorangestellt beim verneinten (*no me lo digas*). Vor *os* fällt das -d weg: *sentaos*.
+L: In Lateinamerika gibt es kein *vosotros*: dort *hablen*. In Argentinien heißt der Befehl mit *vos* *hablá, vení, decí*.
+E: Ven aquí y siéntate, pero no toques nada. = Komm her und setz dich, aber fass nichts an.
+c ___ la puerta, por favor, hace frío. (tú) | Cierra | Cierre | Cierras # Bejaht tú.
+c No ___ tan rápido, no te entiendo. (tú) | hables | habla | hablas # Verneint: Subjuntivo.
+c ¡___ aquí ahora mismo! (tú, venir) | Ven | Viene | Venga # Unregelmäßig: ven.
+c Chicos, ___ los deberes antes de salir. (vosotros) | haced | hagan | hacéis # vosotros: -d.
+c ___, señora, por aquí. (pasar, usted) | Pase | Pasa | Pasad # usted: Subjuntivo.
+t ___ la verdad. (tú, decir) | Di # Unregelmäßig: di.
+t No ___ miedo. (tú, tener) | tengas # Verneint: Subjuntivo.
+t ___ aquí, por favor. (vosotros, sentarse) | Sentaos # Das -d fällt vor os weg.
+t No ___ tarde. (vosotros, llegar) | lleguéis # Verneint, g wird gu.
+f No {ponte>te pongas} nervioso. # Verneint: Pronomen davor und Subjuntivo.
+f Carlos, {hace>haz} la maleta esta noche, que mañana no hay tiempo. # Unregelmäßig: haz.
+f Dímelo cuando puedas. # Bejaht mit angehängten Pronomen: richtig.
+d Sag es mir nicht! (tú) | No me lo digas # Verneint: Subjuntivo, Pronomen davor.
+d Geht nach Hause! (vosotros, irse) | Idos a casa / Iros a casa / Marchaos a casa # idos; die Form iros ist inzwischen ebenfalls zugelassen.
+
+## subj-forma | B1 | Subjuntivo | Formen des Presente de subjuntivo
+R: Nimm die *yo*-Form des Präsens, streiche -o und tausche den Vokal: -ar bekommt **e**, -er/-ir bekommt **a**: *tengo → tenga, conozco → conozca, hablo → hable*.
+R: Unregelmäßig: *sea, esté, dé, vaya, sepa, haya*.
+R: Vokalwechsel bleibt wie im Präsens; bei -ir auch in *nosotros/vosotros*: *durmamos, sintáis, pidamos*. Schreibung: *buscar → busque, pagar → pague, empezar → empiece*.
+B fr: *que je sache* und *que tu ailles* entsprechen *que sepa* und *que vayas*.
+E: Espero que tengas tiempo y que vengas. = Ich hoffe, dass du Zeit hast und kommst.
+c Quiero que (tú) me ___ la verdad. | digas | dices | dirás # digo, also diga-.
+c Es mejor que ___ pronto. (nosotros, salir) | salgamos | salimos | saldremos # salgo, also salga-.
+c Ojalá ___ buen tiempo. (hacer) | haga | hace | hará # hago, also haga.
+c Espero que todo ___ bien. (ir) | vaya | va | irá # Unregelmäßig: vaya.
+t Dudo que Juan lo ___. (saber) | sepa # Unregelmäßig.
+t Quiero que (vosotros) ___ bien esta noche. (dormir) | durmáis # -ir: o wird u.
+t Es necesario que (tú) ___ el autobús. (coger) | cojas # cojo, also coja-.
+t Ojalá ___ entradas. (haber) | haya # Unregelmäßig: haya.
+t Me pide que ___ más despacio. (yo, conducir) | conduzca # conduzco, also conduzca.
+t Es raro que no ___ nadie. (contestar) | conteste # -ar bekommt e.
+f Espero que {encuentras>encuentres} trabajo pronto. # esperar que verlangt Subjuntivo.
+f Quieren que {empezemos>empecemos} ya. # z wird vor e zu c.
+f Ojalá no llueva mañana. # Richtig: llover, llueva.
+d Hoffentlich kommt sie. | Ojalá venga / Espero que venga / Ojalá que venga # venir, venga.
+
+## subj-deseo | B1 | Subjuntivo | Wunsch, Wille, Gefühl: quiero que vengas
+R: Nach Verben des **Wollens und Fühlens** steht Subjuntivo, wenn das Subjekt wechselt: *querer, esperar, pedir, aconsejar, prohibir, alegrarse de, sentir, temer, gustar que*.
+R: Bleibt das Subjekt gleich, steht der Infinitiv: *Quiero ir*, aber *Quiero que vayas*.
+F: Im Deutschen steht nach „ich hoffe, dass“ der Indikativ. Im Spanischen nicht.
+B fr: Vorsicht: *j'espère que tu viens* steht im Indikativ, *espero que vengas* im Subjuntivo.
+B ru: *Я хочу, чтобы ты пришёл* hat dieselbe Logik: nach *чтобы* steht eine eigene Form.
+E: Me alegro de que estés aquí, pero siento que no puedas quedarte. = Ich freue mich, dass du da bist, aber schade, dass du nicht bleiben kannst.
+c Mis padres quieren que ___ medicina. (yo) | estudie | estudio | estudiar # Subjektwechsel: Subjuntivo.
+c Quiero ___ más idiomas. | aprender | que aprendo | que aprenda # Gleiches Subjekt: Infinitiv.
+c Me molesta que la gente ___ en el cine. | hable | habla | hablar # Gefühl: Subjuntivo.
+c Te aconsejo que no ___ ese vino. | pidas | pides | pedirás # Ratschlag: Subjuntivo.
+c Sentimos mucho que no ___ venir. (vosotros) | podáis | podéis | podréis # Bedauern: Subjuntivo.
+t Espero que (tú) ___ un buen viaje. (tener) | tengas # Hoffnung.
+t El médico me ha prohibido que ___ sal. (tomar) | tome # Verbot.
+t Nos alegramos de que ___ bien. (vosotros, estar) | estéis # Freude.
+t Le pido que me ___ otra oportunidad. (dar) | dé # dé mit Akzent.
+f Espero que {puedes>puedas} ayudarme. # esperar que: Subjuntivo.
+f Quiero {que yo aprenda>aprender} a nadar. # Gleiches Subjekt: Infinitiv.
+f Me gusta que seas sincero. # Gefühl und Wertung: richtig.
+d Ich will, dass du mir hilfst. (tú) | Quiero que me ayudes # Wille mit Subjektwechsel.
+d Er bittet uns, still zu sein. (guardar silencio) | Nos pide que guardemos silencio # pedir que + Subjuntivo.
+
+## subj-impersonal | B1 | Subjuntivo | Es importante que, es verdad que
+R: Wertung, Notwendigkeit, Möglichkeit: **Subjuntivo**. *Es importante / necesario / normal / posible / raro / una pena que…*
+R: Gewissheit: **Indicativo**. *Es verdad / cierto / evidente / obvio que…, está claro que…*
+R: Verneinte Gewissheit kippt in den Subjuntivo: *No es verdad que **sea** caro.*
+R: Ohne eigenes Subjekt reicht der Infinitiv: *Es importante dormir.*
+B fr: Wie *il est important que tu viennes* und *il est clair que tu viens*.
+E: Es evidente que tienes razón, pero es posible que nadie te crea. = Offensichtlich hast du recht, aber vielleicht glaubt dir keiner.
+c Es importante que ___ a tiempo. (nosotros) | lleguemos | llegamos | llegar # Wertung: Subjuntivo.
+c Está claro que la inflación ___ a todos. | afecta | afecte | afectar # Gewissheit: Indikativ.
+c No es verdad que los españoles ___ siempre la siesta. | duerman | duermen | dormir # Verneinte Gewissheit: Subjuntivo.
+c Es posible que ___ esta noche. | nieve | nieva | nevará # Möglichkeit: Subjuntivo.
+c Es verdad que el piso ___ pequeño. | es | sea | ser # Tatsache: Indikativ.
+t Es una pena que no ___ venir. (tú, poder) | puedas # Bedauern.
+t Es obvio que el gobierno ___ presión. (tener, presente) | tiene # Gewissheit.
+t Es normal que los niños ___ preguntas. (hacer) | hagan # Wertung.
+t Es necesario ___ antes de hablar. (pensar) | pensar # Allgemein, ohne Subjekt: Infinitiv.
+f Es cierto que {haya>hay} mucha corrupción. # Gewissheit: Indikativ.
+f Es mejor que {vas>vayas} en tren. # Wertung: Subjuntivo.
+f No es cierto que el examen sea difícil. # Verneinte Gewissheit: richtig.
+d Es ist wichtig, dass du die Wahrheit sagst. (tú) | Es importante que digas la verdad # Wertung.
+d Es ist klar, dass er lügt. (mentir) | Está claro que miente / Es evidente que miente / Está claro que él miente # Gewissheit: Indikativ.
+
+## subj-opinion | B1 | Subjuntivo | creo que, no creo que
+R: Bejahte Meinung und Wahrnehmung: **Indicativo**: *Creo que tiene razón. Veo que estás cansado.*
+R: Verneint oder bezweifelt: **Subjuntivo**: *No creo que tenga razón. Dudo que venga.*
+R: *quizá(s), tal vez, probablemente*: beides möglich, Subjuntivo klingt unsicherer. *A lo mejor* steht immer mit Indikativ.
+F: *No sé si* verlangt Indikativ: *No sé si viene.*
+B fr: Genau wie *je crois qu'il a* und *je ne crois pas qu'il ait*.
+E: Creo que el plan es bueno, pero no creo que funcione en un mes. = Ich halte den Plan für gut, glaube aber nicht, dass er in einem Monat aufgeht.
+c Creo que el tren ___ a las ocho. | sale | salga | salir # Bejahte Meinung: Indikativ.
+c No creo que ___ mañana. (llover) | llueva | llueve | lloverá # Verneinte Meinung: Subjuntivo.
+c Dudo que esa ley ___ el problema. | resuelva | resuelve | resolver # Zweifel: Subjuntivo.
+c A lo mejor ___ a verte esta tarde. (nosotros) | vamos | vayamos | ir # a lo mejor: Indikativ.
+c Me parece que (tú) ___ equivocado. | estás | estés | estar # Bejahte Meinung.
+t No pienso que el fútbol ___ más importante que la ciencia. (ser) | sea # Verneinte Meinung.
+t Supongo que ya lo ___. (tú, saber, presente) | sabes # suponer bejaht: Indikativ.
+t No me parece que ___ una buena idea. (ser) | sea # Verneint: Subjuntivo.
+f Creo que {sea>es} mejor esperar. # Bejahte Meinung: Indikativ.
+f No creo que la película {gana>gane} el premio. # Verneint: Subjuntivo.
+f No sé si tiene tiempo. # no saber si: Indikativ, richtig.
+d Ich glaube nicht, dass er recht hat. | No creo que tenga razón / No creo que él tenga razón # Verneinte Meinung.
+d Vielleicht kommt sie morgen. (a lo mejor) | A lo mejor viene mañana / A lo mejor mañana viene / A lo mejor ella viene mañana # Immer Indikativ.
+
+## subj-cuando | B1 | Subjuntivo | cuando venga: Zeitsätze
+R: Liegt die Handlung noch **in der Zukunft**, steht nach *cuando, en cuanto, hasta que, mientras, después de que, tan pronto como* der Subjuntivo: *Cuando llegues, llámame.*
+R: Gewohnheit oder Vergangenheit: Indikativ: *Cuando llego, siempre llamo. Cuando llegué, llamé.*
+R: *antes de que* steht **immer** mit Subjuntivo.
+F: Nie Futuro nach *cuando* in diesem Sinn: *cuando vendrás* ist falsch. In echten Fragen mit *cuándo* ist Futuro richtig: *¿Cuándo vendrás?*
+B fr: Genau hier überträgt man leicht falsch: *quand tu viendras* = *cuando vengas*.
+E: En cuanto sepa algo, te escribo. = Sobald ich etwas weiß, schreibe ich dir.
+c Cuando ___ dinero, me compraré una moto. | tenga | tengo | tendré # Zukunft: Subjuntivo.
+c Cuando ___ a Madrid, siempre comemos churros. | vamos | vayamos | iremos # Gewohnheit: Indikativ.
+c Espera aquí hasta que ___. (yo) | vuelva | vuelvo | volveré # Noch nicht eingetreten.
+c Vámonos antes de que ___. | llueva | llueve | lloverá # antes de que: immer Subjuntivo.
+c Ayer, cuando ___ el examen, lo celebramos. | aprobé | apruebe | aprobaré # Vergangenheit: Indikativ.
+t Llámame en cuanto (tú) ___ a casa. (llegar) | llegues # Zukunft.
+t No me iré hasta que (tú) me ___ la verdad. (decir) | digas # Zukunft.
+t Cuando (yo) ___ mayor, quiero ser piloto. (ser) | sea # Feste Wendung: cuando sea mayor.
+t Mi abuelo se duerme cada vez que ___ la tele. (ver) | ve # Gewohnheit: Indikativ.
+f Cuando {terminarás>termines} el libro, préstamelo. # Nach cuando kein Futuro.
+f Todos los domingos, cuando {venga>viene} mi tía, trae bombones. # Gewohnheit: Indikativ.
+f ¿Cuándo volverás? # Direkte Frage mit cuándo: Futuro richtig.
+d Wenn du ankommst, ruf mich an. (tú) | Cuando llegues, llámame / Llámame cuando llegues # Zukunft: Subjuntivo.
+d Bevor du gehst, mach das Licht aus. (tú, irse, apagar) | Antes de irte, apaga la luz / Antes de que te vayas, apaga la luz / Apaga la luz antes de irte / Apaga la luz antes de que te vayas # Gleiches Subjekt: eher Infinitiv.

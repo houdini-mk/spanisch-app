@@ -1,0 +1,383 @@
+## politica | Politik
+el gobierno | die Regierung | El gobierno aprobó la ley ayer. | Die Regierung verabschiedete gestern das Gesetz. | fr gouvernement
+la ley | das Gesetz | La nueva ley entra en vigor en enero. | Das neue Gesetz tritt im Januar in Kraft. | fr loi
+el partido | die Partei; das Spiel | El partido perdió las elecciones. | Die Partei verlor die Wahlen.
+las elecciones | die Wahlen | Las elecciones se celebran cada cuatro años. | Die Wahlen finden alle vier Jahre statt. | fr élections
+votar | wählen, abstimmen | Mucha gente joven no vota. | Viele junge Leute wählen nicht. | en vote
+el voto | die Stimme (Wahl) | Ganó por solo cien votos. | Er gewann mit nur hundert Stimmen.
+el diputado | der Abgeordnete | Los diputados debatieron toda la noche. | Die Abgeordneten debattierten die ganze Nacht. | fr député
+la derecha | die Rechte; rechts | La derecha ganó en varias regiones. | Die Rechte gewann in mehreren Regionen.
+la izquierda | die Linke; links | La izquierda propone subir el salario mínimo. | Die Linke schlägt vor, den Mindestlohn zu erhöhen.
+el acuerdo | die Einigung, das Abkommen | Por fin llegaron a un acuerdo. | Endlich kamen sie zu einer Einigung. | fr accord
+el desacuerdo | die Meinungsverschiedenheit | El desacuerdo entre los socios es evidente. | Die Meinungsverschiedenheit zwischen den Partnern ist offensichtlich. | fr désaccord
+apoyar | unterstützen | Nadie apoyó la propuesta. | Niemand unterstützte den Vorschlag. | fr appuyer
+la propuesta | der Vorschlag | La propuesta fue rechazada. | Der Vorschlag wurde abgelehnt. | en proposal
+rechazar | ablehnen | El Senado rechazó la reforma. | Der Senat lehnte die Reform ab.
+dimitir | zurücktreten | El ministro dimitió tras el escándalo. | Der Minister trat nach dem Skandal zurück. | fr démissionner
+el poder | die Macht | El poder no debe estar en una sola persona. | Die Macht sollte nicht bei einer einzigen Person liegen. | fr pouvoir
+la frontera | die Grenze | Cruzaron la frontera a pie. | Sie überquerten die Grenze zu Fuß. | fr frontière
+el ciudadano | der Bürger | Todos los ciudadanos tienen derecho a votar. | Alle Bürger haben das Recht zu wählen. | fr citoyen
+el ayuntamiento | das Rathaus, die Stadtverwaltung | El ayuntamiento ha prohibido los coches en el centro. | Die Stadtverwaltung hat Autos im Zentrum verboten.
+el alcalde | der Bürgermeister | La alcaldesa inauguró el puente. | Die Bürgermeisterin weihte die Brücke ein.
+la manifestación | die Demonstration | Miles de personas fueron a la manifestación. | Tausende gingen zur Demonstration. | fr manifestation
+exigir | fordern, verlangen | Los trabajadores exigen mejores sueldos. | Die Arbeiter fordern bessere Löhne. | fr exiger
+la dictadura | die Diktatur | La dictadura de Franco duró hasta 1975. | Francos Diktatur dauerte bis 1975. | ru диктатура
+el golpe de Estado | der Staatsstreich | El golpe de Estado en Chile fue en 1973. | Der Staatsstreich in Chile war 1973. | fr coup d'État
+la corrupción | die Korruption | El juez investiga un caso de corrupción. | Der Richter ermittelt in einem Korruptionsfall. | ru коррупция
+gobernar | regieren | Es difícil gobernar sin mayoría. | Es ist schwierig, ohne Mehrheit zu regieren. | fr gouverner
+la mayoría | die Mehrheit | La mayoría está a favor. | Die Mehrheit ist dafür. | fr majorité
+el portavoz | der Sprecher | El portavoz no quiso hacer declaraciones. | Der Sprecher wollte keine Erklärung abgeben. | fr porte-parole
+anunciar | ankündigen, bekannt geben | El presidente anunció nuevas medidas. | Der Präsident kündigte neue Maßnahmen an. | fr annoncer
+la medida | die Maßnahme | La medida afecta a todo el país. | Die Maßnahme betrifft das ganze Land. | fr mesure
+
+## economia | Wirtschaft
+la empresa | das Unternehmen | La empresa contrató a cincuenta personas. | Das Unternehmen stellte fünfzig Leute ein. | fr entreprise
+el sueldo | das Gehalt | Los sueldos no suben tanto como los precios. | Die Gehälter steigen nicht so stark wie die Preise.
+el desempleo | die Arbeitslosigkeit | El desempleo juvenil sigue siendo alto. | Die Jugendarbeitslosigkeit ist weiterhin hoch.
+el paro | die Arbeitslosigkeit (Spanien) | Lleva un año en paro. | Er ist seit einem Jahr arbeitslos.
+el impuesto | die Steuer | Quieren bajar el impuesto sobre la renta. | Sie wollen die Einkommensteuer senken. | fr impôt
+la deuda | die Schulden, die Schuld | El país no puede pagar la deuda. | Das Land kann die Schulden nicht bezahlen. | fr dette; en debt
+el préstamo | das Darlehen | Pidieron un préstamo al banco. | Sie baten die Bank um ein Darlehen. | fr prêt
+ahorrar | sparen | Ahorramos un poco cada mes. | Wir sparen jeden Monat ein wenig.
+gastar | ausgeben | Gasta demasiado en ropa. | Sie gibt zu viel für Kleidung aus.
+el gasto | die Ausgabe | Hay que reducir los gastos. | Man muss die Ausgaben senken.
+la ganancia | der Gewinn | La ganancia fue menor que el año pasado. | Der Gewinn war kleiner als letztes Jahr. | fr gain
+el beneficio | der Gewinn; der Nutzen | El banco duplicó sus beneficios. | Die Bank verdoppelte ihre Gewinne. | fr bénéfice
+la pérdida | der Verlust | La compañía anunció grandes pérdidas. | Die Firma meldete große Verluste. | fr perte
+el mercado | der Markt | El mercado laboral ha cambiado. | Der Arbeitsmarkt hat sich verändert. | fr marché
+la competencia | der Wettbewerb, die Konkurrenz | La competencia baja los precios. | Der Wettbewerb senkt die Preise. | fr concurrence
+el consumidor | der Verbraucher | La norma protege al consumidor. | Die Vorschrift schützt den Verbraucher. | fr consommateur
+la oferta | das Angebot | La oferta no cubre la demanda. | Das Angebot deckt die Nachfrage nicht. | fr offre
+la demanda | die Nachfrage; die Klage | La demanda de litio crece cada año. | Die Nachfrage nach Lithium wächst jedes Jahr. | fr demande
+subir | steigen; erhöhen | El alquiler ha subido un diez por ciento. | Die Miete ist um zehn Prozent gestiegen.
+bajar | sinken; senken | La inflación bajó en otoño. | Die Inflation sank im Herbst. | fr baisser
+el alquiler | die Miete | Pagan un alquiler altísimo. | Sie zahlen eine extrem hohe Miete.
+la inversión | die Investition | La inversión extranjera aumentó. | Die Auslandsinvestitionen nahmen zu.
+invertir | investieren | No quiso invertir en bolsa. | Er wollte nicht an der Börse investieren.
+la bolsa | die Börse; die Tasche | La bolsa cerró con pérdidas. | Die Börse schloss mit Verlusten. | fr bourse
+el crecimiento | das Wachstum | El crecimiento se ha frenado. | Das Wachstum hat sich verlangsamt. | fr croissance
+el desarrollo | die Entwicklung | El desarrollo de la región depende del turismo. | Die Entwicklung der Region hängt vom Tourismus ab.
+la materia prima | der Rohstoff | Bolivia exporta materias primas. | Bolivien exportiert Rohstoffe. | fr matière première
+la cadena | die Kette | Es la mayor cadena de ropa del país. | Es ist die größte Modekette des Landes. | fr chaîne
+el comercio | der Handel | El comercio con Asia ha crecido. | Der Handel mit Asien ist gewachsen. | fr commerce
+quebrar | pleitegehen; zerbrechen | Muchas tiendas quebraron durante la crisis. | Viele Geschäfte gingen in der Krise pleite.
+
+## derecho | Recht
+el derecho | das Recht; Jura | Tienes derecho a un abogado. | Du hast das Recht auf einen Anwalt. | fr droit
+el juez | der Richter | La jueza dictó sentencia. | Die Richterin verkündete das Urteil. | fr juge
+el juicio | der Prozess; das Urteilsvermögen | El juicio empezará en marzo. | Der Prozess beginnt im März.
+la sentencia | das Urteil | La sentencia se puede recurrir. | Gegen das Urteil kann man Rechtsmittel einlegen. | fr sentence
+el abogado | der Anwalt | El abogado defendió bien a su cliente. | Der Anwalt verteidigte seinen Mandanten gut. | fr avocat
+demandar | verklagen | Demandaron a la empresa por publicidad engañosa. | Sie verklagten die Firma wegen irreführender Werbung.
+la multa | das Bußgeld, die Strafe | La Comisión impuso una multa de millones. | Die Kommission verhängte ein Millionenbußgeld.
+el delito | die Straftat | El fraude es un delito. | Betrug ist eine Straftat. | fr délit
+culpable | schuldig | El jurado lo declaró culpable. | Die Geschworenen erklärten ihn für schuldig. | fr coupable
+inocente | unschuldig | Siempre dijo que era inocente. | Er sagte immer, er sei unschuldig. | fr innocent
+la prueba | der Beweis; die Prüfung | No hay pruebas suficientes. | Es gibt nicht genügend Beweise. | fr preuve
+el testigo | der Zeuge | El testigo cambió su versión. | Der Zeuge änderte seine Version.
+el contrato | der Vertrag | Firmaron el contrato el lunes. | Sie unterschrieben den Vertrag am Montag. | fr contrat
+la norma | die Vorschrift, die Regel | La norma europea es más estricta. | Die europäische Vorschrift ist strenger. | ru норма
+prohibir | verbieten | Está prohibido acordar precios. | Es ist verboten, Preise abzusprechen. | en prohibit
+permitir | erlauben | No permiten entrar con comida. | Sie erlauben nicht, mit Essen hineinzugehen. | fr permettre
+cumplir | erfüllen, einhalten | Hay que cumplir la ley. | Man muss das Gesetz einhalten.
+incumplir | verstoßen gegen, nicht einhalten | La empresa incumplió el contrato. | Die Firma hielt den Vertrag nicht ein.
+el cártel | das Kartell | El cártel fijaba los precios en secreto. | Das Kartell legte die Preise heimlich fest. | fr cartel
+el monopolio | das Monopol | El Estado tenía el monopolio del tabaco. | Der Staat hatte das Tabakmonopol. | fr monopole
+la fusión | die Fusion | La fusión fue bloqueada por las autoridades. | Die Fusion wurde von den Behörden blockiert. | fr fusion
+el abuso | der Missbrauch | Investigan un posible abuso de poder. | Sie untersuchen einen möglichen Machtmissbrauch. | fr abus
+la denuncia | die Anzeige | Puso una denuncia en comisaría. | Sie erstattete auf der Wache Anzeige.
+recurrir | anfechten; zurückgreifen auf | Van a recurrir la decisión. | Sie werden die Entscheidung anfechten.
+el plazo | die Frist | El plazo termina el viernes. | Die Frist endet am Freitag.
+justo | gerecht; genau | No me parece un precio justo. | Das scheint mir kein fairer Preis zu sein. | fr juste
+la querella | die Strafanzeige, die Klage | Presentaron una querella contra el director. | Sie stellten Strafanzeige gegen den Direktor.
+engañar | täuschen, betrügen | El anuncio engaña a los clientes. | Die Anzeige täuscht die Kunden.
+la cárcel | das Gefängnis | Pasó seis años en la cárcel. | Er verbrachte sechs Jahre im Gefängnis.
+detener | festnehmen; anhalten | La policía detuvo a dos sospechosos. | Die Polizei nahm zwei Verdächtige fest.
+
+## historia | Geschichte
+el siglo | das Jahrhundert | La catedral es del siglo XIII. | Die Kathedrale stammt aus dem 13. Jahrhundert. | fr siècle
+la guerra | der Krieg | La guerra civil dividió a las familias. | Der Bürgerkrieg spaltete die Familien. | fr guerre
+la paz | der Frieden | Firmaron la paz en 2016. | Sie schlossen 2016 Frieden. | fr paix
+el rey | der König | El rey abandonó el país en 1931. | Der König verließ das Land 1931. | fr roi
+la reina | die Königin | La reina Isabel apoyó el viaje. | Königin Isabella unterstützte die Reise. | fr reine
+el imperio | das Reich | El imperio inca llegaba hasta Chile. | Das Inkareich reichte bis nach Chile. | ru империя
+conquistar | erobern | Cortés conquistó Tenochtitlan en 1521. | Cortés eroberte Tenochtitlan 1521. | fr conquérir
+la conquista | die Eroberung | La conquista cambió el continente. | Die Eroberung veränderte den Kontinent. | fr conquête
+el pueblo | das Volk; das Dorf | El pueblo salió a la calle. | Das Volk ging auf die Straße. | fr peuple
+indígena | indigen | Las lenguas indígenas siguen vivas. | Die indigenen Sprachen leben weiter. | fr indigène
+la esclavitud | die Sklaverei | Cuba abolió la esclavitud en 1886. | Kuba schaffte die Sklaverei 1886 ab. | fr esclavage
+la independencia | die Unabhängigkeit | México celebra su independencia en septiembre. | Mexiko feiert seine Unabhängigkeit im September. | fr indépendance
+la batalla | die Schlacht | Perdieron la batalla, pero no la guerra. | Sie verloren die Schlacht, aber nicht den Krieg. | fr bataille
+derrotar | besiegen | Bolívar derrotó a los españoles en Boyacá. | Bolívar besiegte die Spanier bei Boyacá.
+la derrota | die Niederlage | La derrota de 1898 fue un trauma nacional. | Die Niederlage von 1898 war ein nationales Trauma. | fr déroute
+el exilio | das Exil | Muchos escritores murieron en el exilio. | Viele Schriftsteller starben im Exil. | fr exil
+huir | fliehen | Miles de personas huyeron a Francia. | Tausende flohen nach Frankreich. | fr fuir
+durar | dauern | El asedio duró tres meses. | Die Belagerung dauerte drei Monate. | fr durer
+fundar | gründen | Los romanos fundaron Mérida. | Die Römer gründeten Mérida. | fr fonder
+desaparecer | verschwinden | Durante la dictadura desaparecieron miles de personas. | Während der Diktatur verschwanden Tausende. | fr disparaître
+la herencia | das Erbe | La herencia árabe se nota en la lengua. | Das arabische Erbe merkt man der Sprache an. | fr héritage
+la época | die Epoche, die Zeit | En aquella época no había luz eléctrica. | Zu jener Zeit gab es kein elektrisches Licht. | fr époque
+antiguo | alt, ehemalig | Es el puente más antiguo de la ciudad. | Es ist die älteste Brücke der Stadt. | fr ancien
+el soldado | der Soldat | Los soldados volvieron a casa. | Die Soldaten kehrten nach Hause zurück. | ru солдат
+el descubrimiento | die Entdeckung | Fue un descubrimiento casual. | Es war eine zufällige Entdeckung. | fr découverte
+la transición | der Übergang | La Transición llevó a la Constitución de 1978. | Die Transición führte zur Verfassung von 1978. | fr transition
+la memoria | die Erinnerung, das Gedächtnis | La memoria histórica sigue dividiendo. | Die historische Erinnerung spaltet noch immer. | fr mémoire
+enfrentarse a | sich stellen, gegenüberstehen | Se enfrentaron al ejército. | Sie stellten sich der Armee. | fr affronter
+el acontecimiento | das Ereignis | Fue el acontecimiento del siglo. | Es war das Ereignis des Jahrhunderts.
+a lo largo de | im Laufe von, entlang | Cambió mucho a lo largo de los siglos. | Es veränderte sich stark im Laufe der Jahrhunderte. | fr au long de
+
+## ajedrez | Schach
+el ajedrez | das Schach | El ajedrez llegó a España con los árabes. | Das Schach kam mit den Arabern nach Spanien.
+el tablero | das Brett | Coloca las piezas en el tablero. | Stell die Figuren auf das Brett.
+la pieza | die Figur; das Stück | Cada pieza se mueve de otra manera. | Jede Figur zieht anders. | fr pièce
+la jugada | der Zug (im Spiel) | Fue una jugada brillante. | Es war ein brillanter Zug.
+el peón | der Bauer (Schach) | El peón pasado decidió la partida. | Der Freibauer entschied die Partie. | fr pion
+el caballo | der Springer; das Pferd | El caballo salta sobre las piezas. | Der Springer springt über die Figuren. | fr cheval
+el alfil | der Läufer (Schach) | El alfil se mueve en diagonal. | Der Läufer zieht diagonal.
+la torre | der Turm | Las torres dominan la columna abierta. | Die Türme beherrschen die offene Linie. | fr tour
+la dama | die Dame | Sacrificó la dama para dar mate. | Er opferte die Dame, um matt zu setzen. | fr dame
+el jaque | das Schach (Ansage) | Jaque al rey: hay que moverlo. | Schach dem König: Man muss ihn ziehen. | ru шах
+el jaque mate | das Schachmatt | Dio jaque mate en diez jugadas. | Er setzte in zehn Zügen matt. | ru шах и мат
+la partida | die Partie; die Abreise | La partida acabó en tablas. | Die Partie endete remis. | fr partie
+las tablas | das Remis | Ofreció tablas en la jugada treinta. | Er bot im dreißigsten Zug remis an.
+el enroque | die Rochade | El enroque protege al rey. | Die Rochade schützt den König. | fr roque
+la apertura | die Eröffnung | Estudia la apertura española. | Er studiert die Spanische Eröffnung. | fr ouverture
+el final | das Endspiel; das Ende | Capablanca era un genio de los finales. | Capablanca war ein Genie der Endspiele.
+el adversario | der Gegner | Su adversario tardó una hora en mover. | Sein Gegner brauchte eine Stunde zum Ziehen. | fr adversaire
+rendirse | aufgeben | Se rindió tras perder la torre. | Er gab nach dem Turmverlust auf. | fr se rendre
+amenazar | drohen, bedrohen | El caballo amenaza a la dama. | Der Springer bedroht die Dame. | fr menacer
+clavar | fesseln (Schach); nageln | El alfil clava el caballo. | Der Läufer fesselt den Springer. | fr clouer
+el sacrificio | das Opfer | El sacrificio era correcto. | Das Opfer war korrekt. | fr sacrifice
+la ventaja | der Vorteil | Las blancas tienen ventaja. | Weiß steht besser. | fr avantage
+el campeón | der Meister | Es el campeón más joven de la historia. | Er ist der jüngste Meister der Geschichte. | fr champion
+el torneo | das Turnier | El torneo de Linares era famoso. | Das Turnier von Linares war berühmt. | fr tournoi
+la estrategia | die Strategie | Sin estrategia no hay victoria. | Ohne Strategie kein Sieg. | ru стратегия
+capturar | schlagen (Schach); fangen | El peón captura en diagonal. | Der Bauer schlägt diagonal. | fr capturer
+el empate | das Unentschieden | El partido terminó en empate. | Das Spiel endete unentschieden.
+el error | der Fehler | Un solo error te cuesta la partida. | Ein einziger Fehler kostet dich die Partie. | fr erreur
+prever | vorhersehen | Hay que prever la respuesta del rival. | Man muss die Antwort des Gegners vorhersehen. | fr prévoir
+atrapar | fangen, einfangen | La torre quedó atrapada en la esquina. | Der Turm war in der Ecke gefangen. | fr attraper
+
+## cultura | Kultur und Musik
+la canción | das Lied | La canción habla de los apagones en la isla. | Das Lied handelt von den Stromausfällen auf der Insel. | fr chanson
+la letra | der Songtext; der Buchstabe | No entiendo la letra porque canta rápido. | Ich verstehe den Text nicht, weil er schnell singt. | fr lettre
+el cantante | der Sänger | El cantante nació en Vega Baja. | Der Sänger wurde in Vega Baja geboren. | fr chanteur
+la gira | die Tournee | La gira empieza en julio. | Die Tournee beginnt im Juli.
+el estreno | die Premiere | El estreno fue un éxito. | Die Premiere war ein Erfolg.
+el éxito | der Erfolg; der Hit | Su último disco es un éxito mundial. | Sein letztes Album ist ein Welterfolg.
+el ritmo | der Rhythmus | El ritmo viene de la plena. | Der Rhythmus stammt aus der Plena. | ru ритм
+la obra | das Werk | Es su obra más conocida. | Es ist sein bekanntestes Werk. | fr œuvre
+el escritor | der Schriftsteller | La escritora ganó el Premio Cervantes. | Die Schriftstellerin gewann den Cervantes-Preis. | fr écrivain
+la novela | der Roman | La novela se desarrolla en Macondo. | Der Roman spielt in Macondo. | en novel
+el cuento | die Erzählung, das Märchen | Borges escribió cuentos, no novelas. | Borges schrieb Erzählungen, keine Romane. | fr conte
+el personaje | die Figur (Roman, Film) | El personaje principal es un detective. | Die Hauptfigur ist ein Detektiv. | fr personnage
+la trama | die Handlung | La trama es complicada. | Die Handlung ist kompliziert. | fr trame
+el cuadro | das Gemälde | El cuadro está en el Prado. | Das Gemälde hängt im Prado.
+el pintor | der Maler | El pintor se quedó sordo. | Der Maler wurde taub. | fr peintre
+la exposición | die Ausstellung | La exposición estará abierta hasta mayo. | Die Ausstellung ist bis Mai geöffnet. | fr exposition
+el patrimonio | das Kulturerbe; das Vermögen | La ciudad es patrimonio de la humanidad. | Die Stadt ist Weltkulturerbe. | fr patrimoine
+la fiesta | das Fest; der Feiertag | La fiesta dura toda la semana. | Das Fest dauert die ganze Woche. | fr fête
+la costumbre | die Gewohnheit, der Brauch | Es una costumbre muy antigua. | Das ist ein sehr alter Brauch. | fr coutume
+el orgullo | der Stolz | Habla de su isla con orgullo. | Er spricht mit Stolz von seiner Insel. | fr orgueil
+las raíces | die Wurzeln | Nunca olvida sus raíces. | Er vergisst seine Wurzeln nie. | fr racines
+el público | das Publikum | El público cantó todas las canciones. | Das Publikum sang alle Lieder mit. | ru публика
+el idioma | die Sprache | Se niega a cantar en otro idioma. | Er weigert sich, in einer anderen Sprache zu singen. | en idiom
+el acento | der Akzent | El acento caribeño se come las eses. | Der karibische Akzent verschluckt die s-Laute. | ru акцент
+la película | der Film | La película está rodada en Oaxaca. | Der Film ist in Oaxaca gedreht.
+rodar | drehen (Film); rollen | Rodaron la serie en Sevilla. | Sie drehten die Serie in Sevilla.
+el premio | der Preis (Auszeichnung) | Ganó el premio a la mejor actriz. | Sie gewann den Preis als beste Schauspielerin. | fr prix
+inspirar | inspirieren | El libro se inspira en hechos reales. | Das Buch beruht auf wahren Begebenheiten. | fr inspirer
+rendir homenaje | Ehre erweisen, würdigen | El disco rinde homenaje a la salsa. | Das Album würdigt die Salsa. | fr rendre hommage
+la moda | die Mode | El reguetón ya no es una moda. | Reggaeton ist keine Modeerscheinung mehr. | fr mode
+
+## deporte | Sport und Fußball
+el equipo | die Mannschaft | El equipo entrena por la mañana. | Die Mannschaft trainiert morgens. | fr équipe
+el jugador | der Spieler | El jugador se lesionó la rodilla. | Der Spieler verletzte sich am Knie. | fr joueur
+el entrenador | der Trainer | El entrenador cambió la táctica. | Der Trainer änderte die Taktik. | fr entraîneur
+la selección | die Nationalmannschaft; die Auswahl | La selección ganó el Mundial de 2010. | Die Nationalmannschaft gewann die WM 2010. | fr sélection
+el Mundial | die Weltmeisterschaft | El Mundial se juega cada cuatro años. | Die WM wird alle vier Jahre gespielt. | fr Mondial
+marcar | schießen (Tor); markieren | Marcó dos goles en cinco minutos. | Er schoss zwei Tore in fünf Minuten. | fr marquer
+el portero | der Torwart; der Pförtner | El portero paró el penalti. | Der Torwart hielt den Elfmeter.
+el delantero | der Stürmer | Buscan un delantero centro. | Sie suchen einen Mittelstürmer.
+la defensa | die Abwehr; die Verteidigung | La defensa cometió un fallo. | Die Abwehr machte einen Fehler. | fr défense
+el árbitro | der Schiedsrichter | El árbitro pitó penalti. | Der Schiedsrichter pfiff Elfmeter. | fr arbitre
+el aficionado | der Fan; der Amateur | Los aficionados llenaron el estadio. | Die Fans füllten das Stadion.
+la afición | die Fans; das Hobby | La afición está enfadada. | Die Fans sind verärgert.
+la liga | die Liga | Faltan tres partidos para el final de la liga. | Bis zum Ligaende fehlen drei Spiele. | fr ligue
+ganar | gewinnen; verdienen | Ganamos por dos a uno. | Wir gewannen zwei zu eins. | fr gagner
+perder | verlieren; verpassen | Perdieron en casa. | Sie verloren zu Hause. | fr perdre
+empatar | unentschieden spielen | Empataron a cero. | Sie spielten null zu null.
+el entrenamiento | das Training | El entrenamiento empieza a las nueve. | Das Training beginnt um neun. | fr entraînement
+la carrera | das Rennen; das Studium; die Karriere | Terminó la carrera en tres horas. | Er beendete das Rennen in drei Stunden. | fr carrière
+esforzarse | sich anstrengen | Te has esforzado mucho. | Du hast dich sehr angestrengt. | fr s'efforcer
+el esfuerzo | die Anstrengung | El esfuerzo valió la pena. | Die Anstrengung hat sich gelohnt. | fr effort
+la lesión | die Verletzung | La lesión lo dejó fuera seis meses. | Die Verletzung setzte ihn sechs Monate außer Gefecht. | fr lésion
+el fichaje | die Verpflichtung (Spieler) | Es el fichaje más caro del verano. | Es ist der teuerste Transfer des Sommers.
+fichar | verpflichten, unter Vertrag nehmen | El club fichó a un joven brasileño. | Der Verein verpflichtete einen jungen Brasilianer.
+la cantera | der Nachwuchs (Verein) | La mitad del equipo viene de la cantera. | Die halbe Mannschaft kommt aus dem eigenen Nachwuchs.
+el campo | das Feld; das Land | Los jugadores salieron al campo. | Die Spieler kamen aufs Feld. | fr champ
+la victoria | der Sieg | La victoria llegó en el último minuto. | Der Sieg kam in der letzten Minute. | fr victoire
+el rival | der Gegner | El rival jugó mejor. | Der Gegner spielte besser. | fr rival
+el resultado | das Ergebnis | El resultado no refleja el partido. | Das Ergebnis spiegelt das Spiel nicht wider. | fr résultat
+la rodilla | das Knie | Me duele la rodilla izquierda. | Mir tut das linke Knie weh.
+el empujón | der Schubs, der Anstoß | El gol dio un empujón al equipo. | Das Tor gab der Mannschaft einen Schub.
+
+## viajes | Reisen und Landeskunde
+el viaje | die Reise | El viaje en tren dura tres horas. | Die Zugfahrt dauert drei Stunden. | fr voyage
+el viajero | der Reisende | Los viajeros esperan en el andén. | Die Reisenden warten auf dem Bahnsteig. | fr voyageur
+el retraso | die Verspätung | El vuelo lleva dos horas de retraso. | Der Flug hat zwei Stunden Verspätung. | fr retard
+el equipaje | das Gepäck | Perdieron mi equipaje en Bogotá. | Sie haben in Bogotá mein Gepäck verloren.
+la estancia | der Aufenthalt | Disfruté de mi estancia en Cádiz. | Ich habe meinen Aufenthalt in Cádiz genossen.
+alojarse | unterkommen, wohnen | Nos alojamos en una pensión. | Wir wohnten in einer Pension. | fr se loger
+la isla | die Insel | La isla está a una hora en barco. | Die Insel ist eine Bootsstunde entfernt. | fr île
+la costa | die Küste | La costa norte es más fresca. | Die Nordküste ist kühler. | fr côte
+la sierra | das Gebirge | En la sierra nieva en invierno. | Im Gebirge schneit es im Winter.
+el paisaje | die Landschaft | El paisaje cambia cada diez kilómetros. | Die Landschaft ändert sich alle zehn Kilometer. | fr paysage
+el sendero | der Wanderweg | El sendero llega hasta el lago. | Der Wanderweg führt bis zum See. | fr sentier
+caminar | gehen, zu Fuß gehen | Caminaron 25 kilómetros al día. | Sie gingen 25 Kilometer am Tag.
+el peregrino | der Pilger | Los peregrinos duermen en albergues. | Die Pilger schlafen in Herbergen. | fr pèlerin
+el albergue | die Herberge | El albergue abre a la una. | Die Herberge öffnet um eins. | fr auberge
+el barrio | das Viertel | Es un barrio con mucha vida. | Es ist ein Viertel mit viel Leben.
+la comunidad autónoma | die autonome Region | España tiene 17 comunidades autónomas. | Spanien hat 17 autonome Regionen. | fr communauté autonome
+el habitante | der Einwohner | El pueblo tiene noventa habitantes. | Das Dorf hat neunzig Einwohner. | fr habitant
+el desierto | die Wüste | Atacama es el desierto más seco. | Atacama ist die trockenste Wüste. | fr désert
+la selva | der Urwald | La selva cubre medio país. | Der Urwald bedeckt das halbe Land.
+el volcán | der Vulkan | El volcán entró en erupción de noche. | Der Vulkan brach nachts aus. | ru вулкан
+la temporada | die Saison | En temporada baja es más barato. | In der Nebensaison ist es billiger.
+el recuerdo | die Erinnerung; das Souvenir | Tengo buenos recuerdos de Lima. | Ich habe gute Erinnerungen an Lima.
+recorrer | durchqueren, bereisen | Recorrieron toda la costa en moto. | Sie fuhren die ganze Küste mit dem Motorrad ab. | fr parcourir
+perderse | sich verlaufen | Nos perdimos en el casco antiguo. | Wir haben uns in der Altstadt verlaufen. | fr se perdre
+disfrutar de | genießen | Disfruta de las vistas. | Genieß die Aussicht.
+valer la pena | sich lohnen | Vale la pena subir a la torre. | Es lohnt sich, auf den Turm zu steigen. | fr valoir la peine
+reservar | reservieren | Hay que reservar con antelación. | Man muss im Voraus reservieren. | fr réserver
+el casco antiguo | die Altstadt | El casco antiguo es peatonal. | Die Altstadt ist Fußgängerzone.
+el destino | das Reiseziel; das Schicksal | Cuba es un destino popular. | Kuba ist ein beliebtes Reiseziel. | fr destin
+extranjero | ausländisch; der Ausländer | Estudió un semestre en el extranjero. | Er studierte ein Semester im Ausland. | fr étranger
+
+## cocina | Küche
+la receta | das Rezept | La receta es de mi abuela. | Das Rezept ist von meiner Großmutter. | fr recette
+el plato | der Teller; das Gericht | Es el plato típico de Valencia. | Es ist das typische Gericht aus Valencia. | fr plat
+el sabor | der Geschmack | Tiene un sabor muy fuerte. | Es hat einen sehr kräftigen Geschmack. | fr saveur
+picante | scharf | No me gusta la comida picante. | Ich mag kein scharfes Essen. | fr piquant
+el aceite | das Öl | El aceite de oliva de Jaén es famoso. | Das Olivenöl aus Jaén ist berühmt.
+el ajo | der Knoblauch | Añade dos dientes de ajo. | Gib zwei Knoblauchzehen dazu. | fr ail
+la cebolla | die Zwiebel | ¿Tortilla con cebolla o sin cebolla? | Tortilla mit oder ohne Zwiebel? | de Zwiebel (lat. cepulla)
+hervir | kochen, sieden | El agua hierve a cien grados. | Wasser kocht bei hundert Grad.
+freír | braten, frittieren | Fríe las patatas a fuego lento. | Brate die Kartoffeln bei schwacher Hitze. | fr frire
+asar | braten, grillen | Asan la carne durante horas. | Sie grillen das Fleisch stundenlang.
+mezclar | mischen | Mezcla la harina con el agua. | Mische das Mehl mit dem Wasser. | fr mélanger
+añadir | hinzufügen | Añade una pizca de sal. | Füge eine Prise Salz hinzu. | en add
+la harina | das Mehl | Las arepas se hacen con harina de maíz. | Arepas macht man aus Maismehl. | fr farine (f → h)
+el maíz | der Mais | El maíz es la base de la cocina mexicana. | Mais ist die Grundlage der mexikanischen Küche. | fr maïs
+el marisco | die Meeresfrüchte | El marisco gallego es excelente. | Galicische Meeresfrüchte sind ausgezeichnet.
+la cuchara | der Löffel | Se come con cuchara. | Man isst es mit dem Löffel. | fr cuillère
+el cuchillo | das Messer | El cuchillo no corta bien. | Das Messer schneidet nicht gut. | fr couteau
+el tenedor | die Gabel | Falta un tenedor en la mesa. | Auf dem Tisch fehlt eine Gabel.
+probar | probieren | ¿Has probado el ceviche? | Hast du Ceviche probiert? | de probieren
+crudo | roh | El pescado se sirve crudo. | Der Fisch wird roh serviert. | fr cru
+maduro | reif | El aguacate todavía no está maduro. | Die Avocado ist noch nicht reif. | fr mûr
+la sobremesa | das Beisammensitzen nach dem Essen | La sobremesa duró hasta las seis. | Das Beisammensitzen nach dem Essen dauerte bis sechs.
+la cuenta | die Rechnung | ¿Nos trae la cuenta, por favor? | Bringen Sie uns bitte die Rechnung? | fr compte
+la propina | das Trinkgeld | En México se deja un diez por ciento de propina. | In Mexiko gibt man zehn Prozent Trinkgeld.
+soso | fade, ungesalzen | La sopa está un poco sosa. | Die Suppe ist etwas fade.
+el postre | der Nachtisch | De postre tomaré flan. | Als Nachtisch nehme ich Flan.
+la cosecha | die Ernte | La cosecha de café fue mala. | Die Kaffeeernte war schlecht.
+la bebida | das Getränk | La bebida está incluida. | Das Getränk ist inbegriffen.
+merendar | eine Zwischenmahlzeit essen | Merendamos chocolate con churros. | Wir aßen nachmittags Schokolade mit Churros.
+el horno | der Ofen | Mete el pan en el horno. | Schieb das Brot in den Ofen. | fr four (f → h)
+
+## sociedad | Gesellschaft
+la sociedad | die Gesellschaft | La sociedad envejece. | Die Gesellschaft altert. | fr société
+el medio ambiente | die Umwelt | Protegen el medio ambiente. | Sie schützen die Umwelt. | fr environnement
+la sequía | die Dürre | La sequía afecta al sur. | Die Dürre trifft den Süden. | fr sécheresse
+el incendio | der Brand | El incendio destruyó el bosque. | Der Brand zerstörte den Wald. | fr incendie
+la vivienda | die Wohnung, der Wohnraum | La vivienda es el gran problema. | Wohnraum ist das große Problem.
+la salud | die Gesundheit | La salud es lo primero. | Gesundheit geht vor. | fr santé
+la enfermedad | die Krankheit | Es una enfermedad rara. | Es ist eine seltene Krankheit.
+la pobreza | die Armut | La pobreza ha disminuido. | Die Armut hat abgenommen. | fr pauvreté
+la desigualdad | die Ungleichheit | La desigualdad crece en las ciudades. | Die Ungleichheit wächst in den Städten. | fr inégalité
+la huelga | der Streik | Hay huelga de trenes mañana. | Morgen ist Bahnstreik.
+el sindicato | die Gewerkschaft | Los sindicatos negocian con el gobierno. | Die Gewerkschaften verhandeln mit der Regierung. | fr syndicat
+jubilarse | in Rente gehen | Se jubiló a los 65 años. | Er ging mit 65 in Rente.
+la jubilación | die Rente, der Ruhestand | Espera la jubilación con ganas. | Sie freut sich auf den Ruhestand.
+la migración | die Migration | La migración es un tema central. | Migration ist ein Hauptthema. | ru миграция
+la amenaza | die Bedrohung | El cambio climático es una amenaza. | Der Klimawandel ist eine Bedrohung. | fr menace
+el reto | die Herausforderung | Es el mayor reto de su carrera. | Es ist die größte Herausforderung seiner Karriere.
+la encuesta | die Umfrage | Según la encuesta, la mayoría está en contra. | Laut Umfrage ist die Mehrheit dagegen. | fr enquête
+la red social | das soziale Netzwerk | Lo leí en las redes sociales. | Ich habe es in den sozialen Netzwerken gelesen. | fr réseau social
+la noticia | die Nachricht | La noticia se difundió enseguida. | Die Nachricht verbreitete sich sofort.
+la prensa | die Presse | La prensa publicó los documentos. | Die Presse veröffentlichte die Dokumente. | fr presse
+el periodista | der Journalist | La periodista entrevistó al presidente. | Die Journalistin interviewte den Präsidenten.
+el titular | die Schlagzeile | El titular era engañoso. | Die Schlagzeile war irreführend. | fr titre
+la fuente | die Quelle; der Brunnen | La fuente no es fiable. | Die Quelle ist nicht zuverlässig.
+crecer | wachsen | La población creció rápido. | Die Bevölkerung wuchs schnell. | fr croître
+disminuir | abnehmen, verringern | El tráfico disminuyó un tercio. | Der Verkehr nahm um ein Drittel ab. | fr diminuer
+aumentar | zunehmen, erhöhen | Los precios aumentaron otra vez. | Die Preise stiegen wieder. | fr augmenter
+el apagón | der Stromausfall | El apagón duró diez horas. | Der Stromausfall dauerte zehn Stunden.
+el entorno | das Umfeld | Creció en un entorno difícil. | Er wuchs in einem schwierigen Umfeld auf.
+la convivencia | das Zusammenleben | La convivencia exige respeto. | Zusammenleben verlangt Respekt.
+soler | gewöhnlich tun, pflegen | Suelo leer el periódico por la mañana. | Ich lese gewöhnlich morgens die Zeitung.
+
+## expresiones | Wendungen
+echar de menos | vermissen | Echo de menos a mis amigos. | Ich vermisse meine Freunde.
+darse cuenta de | bemerken, merken | Me di cuenta del error demasiado tarde. | Ich bemerkte den Fehler zu spät. | fr se rendre compte
+tener en cuenta | berücksichtigen | Hay que tener en cuenta el clima. | Man muss das Klima berücksichtigen. | fr tenir compte
+llevarse bien | sich gut verstehen | Me llevo bien con mi suegra. | Ich verstehe mich gut mit meiner Schwiegermutter.
+tener ganas de | Lust haben auf | Tengo ganas de verte. | Ich habe Lust, dich zu sehen.
+hacer caso | beachten, hören auf | Nunca me haces caso. | Du hörst nie auf mich.
+quedar en | vereinbaren | Quedamos en vernos el sábado. | Wir haben vereinbart, uns am Samstag zu sehen.
+dar igual | egal sein | Me da igual el color. | Die Farbe ist mir egal.
+de vez en cuando | ab und zu | De vez en cuando voy al teatro. | Ab und zu gehe ich ins Theater.
+de repente | plötzlich | De repente se apagó la luz. | Plötzlich ging das Licht aus.
+a menudo | oft | A menudo llega tarde. | Er kommt oft zu spät.
+al menos | wenigstens | Al menos lo intentamos. | Wenigstens haben wir es versucht. | fr au moins
+sin embargo | jedoch | Es caro; sin embargo, se vende bien. | Es ist teuer; es verkauft sich jedoch gut.
+por lo tanto | daher, folglich | No hay pruebas; por lo tanto, es inocente. | Es gibt keine Beweise; daher ist er unschuldig.
+en cambio | dagegen | Yo madrugo; mi hermano, en cambio, duerme hasta las once. | Ich stehe früh auf; mein Bruder dagegen schläft bis elf.
+a pesar de | trotz | Salimos a pesar de la lluvia. | Wir gingen trotz des Regens hinaus.
+estar de acuerdo | einverstanden sein | No estoy de acuerdo contigo. | Ich bin nicht deiner Meinung. | fr être d'accord
+meter la pata | ins Fettnäpfchen treten | He metido la pata hasta el fondo. | Ich bin voll ins Fettnäpfchen getreten.
+tomar el pelo | auf den Arm nehmen | ¿Me estás tomando el pelo? | Willst du mich auf den Arm nehmen?
+costar un ojo de la cara | ein Vermögen kosten | El coche costó un ojo de la cara. | Das Auto hat ein Vermögen gekostet. | fr coûter les yeux de la tête
+ser pan comido | ein Kinderspiel sein | El examen fue pan comido. | Die Prüfung war ein Kinderspiel.
+no tener pelos en la lengua | kein Blatt vor den Mund nehmen | Mi abuela no tiene pelos en la lengua. | Meine Oma nimmt kein Blatt vor den Mund.
+ponerse de acuerdo | sich einigen | No se ponen de acuerdo en nada. | Sie einigen sich in nichts. | fr se mettre d'accord
+tener razón | recht haben | Tenías razón desde el principio. | Du hattest von Anfang an recht. | fr avoir raison
+en cuanto a | was … betrifft | En cuanto al precio, ya hablaremos. | Was den Preis betrifft, reden wir noch. | fr quant à
+por supuesto | natürlich | Por supuesto que puedes venir. | Natürlich kannst du kommen.
+de hecho | tatsächlich | De hecho, nunca lo conocí. | Tatsächlich habe ich ihn nie kennengelernt. | fr de fait
+cada vez más | immer mehr | Cada vez más gente trabaja en casa. | Immer mehr Leute arbeiten zu Hause.
+hoy en día | heutzutage | Hoy en día nadie escribe cartas. | Heutzutage schreibt niemand Briefe. | fr aujourd'hui
+tratar de | versuchen; handeln von | El libro trata de la guerra. | Das Buch handelt vom Krieg. | fr traiter de
+
+## verbos | Verben für Fortgeschrittene
+lograr | erreichen, schaffen | Logró terminar a tiempo. | Er schaffte es, rechtzeitig fertig zu werden.
+conseguir | bekommen, schaffen | No conseguí entradas. | Ich habe keine Karten bekommen.
+intentar | versuchen | Inténtalo otra vez. | Versuch es noch einmal. | en intent
+evitar | vermeiden | Evita conducir de noche. | Vermeide es, nachts zu fahren. | fr éviter
+suponer | annehmen; bedeuten | Supongo que tienes razón. | Ich nehme an, du hast recht. | fr supposer
+demostrar | beweisen, zeigen | El estudio demuestra lo contrario. | Die Studie beweist das Gegenteil. | fr démontrer
+mejorar | verbessern, besser werden | Tu español ha mejorado mucho. | Dein Spanisch ist viel besser geworden. | fr améliorer
+empeorar | verschlimmern | La situación empeoró en invierno. | Die Lage verschlimmerte sich im Winter. | fr empirer
+averiguar | herausfinden | Averigua a qué hora sale el tren. | Finde heraus, wann der Zug fährt.
+elegir | wählen, aussuchen | Elige el que más te guste. | Such dir den aus, der dir am besten gefällt. | fr élire
+convencer | überzeugen | No me convence tu argumento. | Dein Argument überzeugt mich nicht. | fr convaincre
+negar | leugnen, verneinen | Negó haber recibido dinero. | Er leugnete, Geld erhalten zu haben. | fr nier
+quejarse de | sich beschweren über | Se queja del ruido. | Er beschwert sich über den Lärm.
+fracasar | scheitern | El plan fracasó. | Der Plan scheiterte.
+crear | schaffen, erschaffen | Crearon cien puestos de trabajo. | Sie schufen hundert Arbeitsplätze. | fr créer
+sustituir | ersetzen | Una máquina sustituyó a tres obreros. | Eine Maschine ersetzte drei Arbeiter. | fr substituer
+proteger | schützen | El muro protege el puerto. | Die Mauer schützt den Hafen. | fr protéger
+destruir | zerstören | El terremoto destruyó la ciudad. | Das Erdbeben zerstörte die Stadt. | fr détruire
+ocultar | verbergen | Ocultó la verdad durante años. | Er verbarg jahrelang die Wahrheit.
+advertir | warnen; bemerken | Los expertos advierten del riesgo. | Die Fachleute warnen vor der Gefahr. | fr avertir
+retrasar | verschieben, verzögern | Retrasaron la reunión una semana. | Sie verschoben das Treffen um eine Woche. | fr retarder
+rechazar | ablehnen | Rechazó la oferta sin pensarlo. | Er lehnte das Angebot ab, ohne nachzudenken.
+arreglar | reparieren, in Ordnung bringen | ¿Puedes arreglar la bici? | Kannst du das Fahrrad reparieren? | fr arranger
+atreverse a | sich trauen | No me atrevo a preguntar. | Ich traue mich nicht zu fragen.
+compartir | teilen | Compartimos piso con dos italianos. | Wir teilen uns die Wohnung mit zwei Italienern.
+confiar en | vertrauen | Confío en ti. | Ich vertraue dir. | fr se fier à
+desarrollar | entwickeln | Desarrollaron una vacuna en un año. | Sie entwickelten in einem Jahr einen Impfstoff.
+sospechar | vermuten, verdächtigen | Sospecho que miente. | Ich vermute, dass er lügt. | fr soupçonner
+surgir | entstehen, auftauchen | Surgió un problema inesperado. | Es tauchte ein unerwartetes Problem auf. | fr surgir
+alcanzar | erreichen | La temperatura alcanzó los 45 grados. | Die Temperatur erreichte 45 Grad.

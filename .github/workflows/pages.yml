@@ -1,0 +1,59 @@
+name: Website und Tagesinhalte
+
+on:
+  push:
+    branches: [ main ]
+    paths: [ 'web/**', 'tools/**', '.github/workflows/pages.yml' ]
+  schedule:
+    # sechsmal am Tag (UTC), nicht zur vollen Stunde, weil GitHub dann überlastet ist
+    - cron: '17 4,7,10,13,16,20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install "chess==1.*"
+
+      - name: Seite zusammenbauen
+        run: python tools/build_web.py
+
+      # Fällt eine Quelle aus, bleiben die Einträge der letzten Fassung stehen
+      - name: Presse, Podcasts, Videos und Schachaufgabe holen
+        run: python tools/build_news.py site/data "https://houdini-mk.github.io/spanisch-app/data/daily.json"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+      # GitHub schaltet Zeitpläne nach 60 Tagen ohne Änderung ab; das hier setzt die Frist zurück
+      - name: Zeitplan aktiv halten
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/enable"

@@ -1,0 +1,195 @@
+## subj-para-que | B2 | Subjuntivo | para que, sin que, a no ser que
+R: Immer mit Subjuntivo: *para que, sin que, antes de que, a no ser que, a menos que, con tal de que, siempre que* (sofern), *en caso de que*.
+R: Gleiches Subjekt: Infinitiv. *Trabajo **para vivir**. Trabajo **para que vivamos** mejor.*
+R: *como si* verlangt immer Imperfecto oder Pluscuamperfecto de subjuntivo: *Habla como si lo supiera todo.*
+B fr: Wie *pour que, sans que, à moins que* mit Subjonctif. *comme si* steht dagegen mit Imparfait.
+B ru: *para que* entspricht *чтобы* mit neuem Subjekt, *para* + Infinitiv *чтобы* + Infinitiv.
+E: Te lo explico otra vez para que lo entiendas. = Ich erkläre es dir noch einmal, damit du es verstehst.
+c Hablo despacio para que me ___. (tú) | entiendas | entiendes | entender # para que: Subjuntivo.
+c Salió de casa sin que nadie lo ___. | viera | vio | veía # sin que, Vergangenheit: Imperfecto de subjuntivo.
+c No iremos a la playa a no ser que ___ sol. | haga | hace | hará # a no ser que: Subjuntivo.
+c Me trata como si ___ un niño. | fuera | sea | soy # como si: Imperfecto de subjuntivo.
+c He venido para ___ contigo. | hablar | que hable | que hablo # Gleiches Subjekt: Infinitiv.
+t Te presto el coche con tal de que lo ___ mañana. (tú, devolver) | devuelvas # con tal de que.
+t En caso de que ___ un problema, llame a este número. (haber) | haya # en caso de que.
+t Les dimos dinero para que ___ comida. (comprar) | compraran / comprasen # Hauptsatz Vergangenheit: Imperfecto de subjuntivo.
+f Entró sin {hizo>hacer} ruido. # Gleiches Subjekt: sin + Infinitiv.
+f Gasta dinero como si {es>fuera} millonario. # como si: fuera oder fuese.
+f Puedes quedarte siempre que no hagas ruido. # siempre que als „sofern“: Subjuntivo, richtig.
+d Ich rufe dich an, damit du dir keine Sorgen machst. (llamar, preocuparse) | Te llamo para que no te preocupes # para que + Subjuntivo.
+
+## subj-aunque | B2 | Subjuntivo | aunque: obwohl und auch wenn
+R: **aunque + Indicativo** nennt eine neue Tatsache: *Aunque llueve, salgo.* „Obwohl es regnet.“
+R: **aunque + Subjuntivo** lässt offen oder hält es für unwichtig: *Aunque llueva, saldré.* „Auch wenn es regnet.“
+R: Unwahrscheinliches: *Aunque fuera rico, seguiría trabajando.*
+R: *a pesar de* + Infinitiv oder Substantiv; *por mucho que* + meist Subjuntivo.
+B fr: *bien que* verlangt immer Subjonctif. *aunque* lässt dir die Wahl.
+E: Aunque es caro, lo he comprado. = Obwohl es teuer ist, habe ich es gekauft.
+E: Aunque sea caro, lo compraré. = Auch wenn es teuer sein sollte, werde ich es kaufen.
+c No sé si lloverá, pero aunque ___, iremos. | llueva | llueve | lloverá # Offen: Subjuntivo.
+c Aunque ayer no ___ bien, hoy estoy despierto. | dormí | duerma | dormiría # Tatsache: Indikativ.
+c Aunque me ___ un millón, no lo haría. | ofrecieran | ofrecen | ofrecerán # Irreal: Imperfecto de subjuntivo.
+c A pesar de ___ cansado, siguió jugando. | estar | estaba | esté # a pesar de + Infinitiv.
+c Por mucho que ___, no lo convencerás. | insistas | insistes | insistirás # por mucho que, Zukunft: Subjuntivo.
+t Aunque ayer ___ mal tiempo, fuimos a la montaña. (hacer, indefinido) | hizo / hacía # Tatsache in der Vergangenheit: Indikativ.
+t Tienes que estudiar, aunque no te ___. (gustar) | guste # „Auch wenn es dir nicht gefällt“.
+t Aunque lo ___, no te lo diría. (yo, saber) | supiera / supiese # Irreal.
+f A pesar de que todos saben que {sea>es} rico, vive como un estudiante. # Tatsache nach saber que: Indikativ.
+f Aunque {tendría>tuviera} tiempo, no iría. # Kein Condicional nach aunque; Imperfecto de subjuntivo.
+f Aunque no estoy de acuerdo, respeto tu opinión. # Tatsache: richtig.
+d Auch wenn es regnet, werde ich gehen. (futuro de ir) | Aunque llueva, iré / Iré aunque llueva # Offen: Subjuntivo.
+
+## subj-relativo | B2 | Subjuntivo | Busco a alguien que sepa ruso
+R: Beschreibt der Relativsatz etwas **Unbekanntes oder Gesuchtes**, steht Subjuntivo: *Busco un piso que tenga balcón.*
+R: Gibt es die Person oder Sache konkret: Indikativ: *Tengo un piso que tiene balcón.*
+R: Nach verneintem Bezugswort Subjuntivo: *No hay nadie que lo sepa.*
+R: *lo que quieras, donde quieras, como quieras* lassen die Wahl offen.
+B fr: *Je cherche quelqu'un qui sache le russe* funktioniert genauso.
+E: ¿Conoces a alguien que arregle ordenadores? = Kennst du jemanden, der Computer repariert?
+c Busco un libro que ___ la Guerra Civil de forma sencilla, ¿me recomiendas alguno? | explique | explica | explicará # Gesucht, noch unbekannt.
+c Tengo un amigo que ___ en Bogotá. | vive | viva | viviera # Konkrete Person: Indikativ.
+c No hay nadie que ___ ganarle al ajedrez. | pueda | puede | podrá # Verneint: Subjuntivo.
+c Puedes sentarte donde ___. (tú) | quieras | quieres | querrás # Freie Wahl: Subjuntivo.
+c El hotel que ___ ayer era muy caro. | vimos | viéramos | veamos # Konkret: Indikativ.
+t Necesitamos a alguien que ___ conducir. (saber) | sepa # Gesucht.
+t ¿Hay algún tren que ___ antes de las siete? (salir) | salga # Existenz offen.
+t No conozco ningún país que no ___ problemas. (tener) | tenga # Verneint.
+t Vivimos en un edificio que no ___ ascensor. (tener, presente) | tiene # Konkret.
+f Busco a cualquier persona que {habla>hable} tres idiomas. # Irgendeine Person: Subjuntivo.
+f No hay nada que me {gusta>guste} en esta tienda. # Verneint: Subjuntivo.
+f Busco a mi vecina, que habla ruso. # Bestimmte Person: Indikativ, richtig.
+d Ich suche ein Hotel, das ein Schwimmbad hat. (tener, piscina) | Busco un hotel que tenga piscina # Gesucht: Subjuntivo.
+d Mach, was du willst. (tú) | Haz lo que quieras # Freie Wahl.
+
+## subj-imperf | B2 | Subjuntivo | Imperfecto de subjuntivo: Formen und Zeitenfolge
+R: Bildung: *ellos*-Form des Indefinido ohne -ron, dann **-ra, -ras, -ra, -ramos, -rais, -ran** oder -se, -ses…: *hicieron → hiciera, dijeron → dijera, fueron → fuera*.
+R: Steht der Hauptsatz in Vergangenheit oder Condicional, folgt Imperfecto de subjuntivo: *Quería que vinieras. Me gustaría que vinieras.*
+R: Höflich: *quisiera, pudiera*. Unerfüllbarer Wunsch: *¡Ojalá tuviera tiempo!*
+F: *nosotros* trägt Akzent: *habláramos, tuviéramos*.
+B fr: Das Französische hat diese Form im Alltag aufgegeben (*je voulais que tu viennes*). Im Spanischen ist sie Pflicht.
+E: Mi padre quería que estudiara Derecho. = Mein Vater wollte, dass ich Jura studiere.
+c Quería que me ___ la verdad. | dijeras | digas | dirías # Hauptsatz Vergangenheit.
+c Me gustaría que ___ más a menudo. | vinieras | vengas | vendrías # Hauptsatz Condicional.
+c Ayer le pedí que ___ la ventana. | cerrara | cierra | cerraba # Vergangenheit: Imperfecto de subjuntivo.
+c ¡Ojalá ___ más tiempo! Pero no lo tengo. | tuviera | tengo | tendría # Unerfüllbarer Wunsch.
+t No creía que ___ posible. (ser) | fuera / fuese # Vergangenheit, verneint.
+t Era importante que todos ___ a tiempo. (llegar) | llegaran / llegasen # llegaron, also llegara-.
+t Me sorprendió que ellos no ___ nada. (decir) | dijeran / dijesen # dijeron: kein i vor dem e.
+t Nos recomendó que ___ en metro. (nosotros, ir) | fuéramos / fuésemos # Akzent in nosotros.
+t ___ una mesa para dos, por favor. (yo, querer, cortés) | Quisiera / Querría # Höfliche Bitte.
+f Esperaba que {vendrías>vinieras} a la fiesta. # Nach esperar que kein Condicional.
+f Me pidieron que {trajiera>trajera} vino. # traer: trajeron, trajera ohne i.
+f No había nadie que supiera la respuesta. # Vergangenheit und verneint: richtig.
+d Ich wollte, dass du es weißt. (tú) | Quería que lo supieras / Quería que lo supieses # saber: supieron, supiera.
+d Sie haben uns geraten zu warten. (aconsejar, esperar) | Nos aconsejaron que esperáramos / Nos aconsejaron esperar / Nos aconsejaron que esperásemos / Nos han aconsejado que esperemos / Nos han aconsejado esperar # Zeitenfolge beachten.
+
+## subj-perf | B2 | Subjuntivo | haya hecho und hubiera hecho
+R: **haya + Partizip**: Vorzeitigkeit zu einem Hauptsatz in der Gegenwart: *Me alegro de que hayas venido.*
+R: **hubiera + Partizip**: Vorzeitigkeit zur Vergangenheit oder Irreales: *No creía que hubiera mentido. Ojalá lo hubiera sabido.*
+R: Nach *cuando* für Abgeschlossenes in der Zukunft: *Cuando hayas terminado, avísame.*
+B fr: *haya venido* entspricht *soit venu*, aber immer mit *haber*.
+E: No creo que hayan llegado todavía. = Ich glaube nicht, dass sie schon angekommen sind.
+c Me alegro de que ___ el examen. (tú) | hayas aprobado | has aprobado | habrás aprobado # Gefühl jetzt, Ereignis davor.
+c ¡Ojalá lo ___ antes! Ahora es tarde. | hubiera sabido | haya sabido | había sabido # Irreal in der Vergangenheit.
+c No creo que Marta ya ___. | haya salido | ha salido | había salido # Verneinte Meinung, Vorzeitigkeit.
+c Negó que ___ el dinero. | hubiera robado | ha robado | habría robado # negar in der Vergangenheit: hubiera.
+t Es una pena que no ___ venir esta semana. (vosotros, poder, perfecto) | hayáis podido # Vorzeitigkeit.
+t Cuando (tú) ___ el artículo, dime qué piensas. (leer, perfecto) | hayas leído # Abgeschlossen in der Zukunft.
+t Busco a alguien que ___ en Cuba. (estar, perfecto) | haya estado # Erfahrung, unbekannte Person.
+t Me extrañó que nadie me ___. (avisar, pluscuamperfecto) | hubiera avisado / hubiese avisado # Vorzeitig zur Vergangenheit.
+f Espero que no {has>hayas} esperado mucho. # esperar que: haya.
+f Ojalá {habría>hubiera} estudiado más. # ojalá nie mit Condicional.
+f Dudo que hayan entendido la pregunta. # Richtig: Zweifel jetzt, Ereignis davor.
+d Ich freue mich, dass du gekommen bist. (Me alegro…, tú) | Me alegro de que hayas venido / Me alegro que hayas venido / Me alegra que hayas venido # Gefühl plus Vorzeitigkeit.
+
+## si-oraciones | B2 | Subjuntivo | Bedingungssätze mit si
+R: Real: **si + Presente**, Hauptsatz Presente, Futuro oder Imperativ: *Si llueve, me quedo.*
+R: Unwahrscheinlich: **si + Imperfecto de subjuntivo**, Hauptsatz Condicional: *Si tuviera dinero, viajaría.*
+R: Vergangen und irreal: **si + hubiera + Partizip**, Hauptsatz *habría* oder *hubiera* + Partizip: *Si lo hubiera sabido, habría venido.*
+F: Nach *si* (wenn, falls) stehen nie Futuro, Condicional oder Presente de subjuntivo.
+B fr: Auch nach *si* kein Conditionnel: *si j'avais*, *si tuviera*. Nur die Form ist anders.
+B ru: *Если бы у меня были деньги* steht im Spanischen im Subjuntivo: *si tuviera dinero*.
+E: Si Capablanca no hubiera perdido en 1927, habría conservado el título. = Hätte Capablanca 1927 nicht verloren, hätte er den Titel behalten.
+c Si ___ tiempo, te ayudaría. | tuviera | tendría | tengo # Irreal jetzt: Imperfecto de subjuntivo.
+c Si mañana ___ sol, iremos a la playa. | hace | hará | haga # Reale Bedingung: Presente.
+c Si me lo ___ dicho, habría ido. | hubieras | habrías | hayas # Irreal in der Vergangenheit.
+c Si fuera presidente, ___ los impuestos. | bajaría | baje | bajaré # Hauptsatz: Condicional.
+c Si ___ a Juan, dale recuerdos. | ves | verás | veas # Real mit Imperativ.
+t Si (yo) ___ español mejor, viviría en Chile. (hablar) | hablara / hablase # Irreal jetzt.
+t Si hubiéramos salido antes, no ___ el tren. (perder) | habríamos perdido / hubiéramos perdido # Irreale Folge.
+t Si no estudias, no ___. (aprobar, futuro) | aprobarás # Reale Folge.
+t ¿Qué harías si te ___ la lotería? (tocar) | tocara / tocase # Hypothese.
+f Si {tendría>tuviera} coche, iría a verte. # Nach si nie Condicional.
+f Si {vengas>vienes} mañana, trae el libro. # Nach si kein Presente de subjuntivo.
+f Si hubiera estudiado, habría aprobado. # Richtig.
+d Wenn ich reich wäre, würde ich eine Insel kaufen. (ser, isla) | Si fuera rico, compraría una isla / Si fuera rica, compraría una isla / Si fuera rico, me compraría una isla / Si fuera rica, me compraría una isla / Compraría una isla si fuera rico / Compraría una isla si fuera rica # si + Imperfecto de subjuntivo.
+d Wenn du willst, gehen wir ins Kino. (tú) | Si quieres, vamos al cine # Real: Presente.
+
+## estilo-indirecto | B2 | Satzbau | Indirekte Rede
+R: Hauptsatz in der Gegenwart: Zeit bleibt. *Dice que está enfermo.*
+R: Hauptsatz in der Vergangenheit: Presente → Imperfecto, Perfecto/Indefinido → Pluscuamperfecto, Futuro → Condicional. *Dijo que estaba enfermo, que había ido al médico y que llamaría.*
+R: Aufforderungen werden zum Subjuntivo: *„Espera.“ → Me dijo que **esperara**.*
+R: Fragen: *preguntó si…* oder *preguntó dónde…* Zeit- und Ortsangaben wandern mit: *mañana → al día siguiente, aquí → allí*.
+B fr: Dieselbe Zeitenfolge wie *il a dit qu'il était, avait été, viendrait*.
+B ru: Das Russische behält die Zeit (*он сказал, что болен*). Im Spanischen verschiebst du sie.
+E: Me prometió que me llamaría al día siguiente. = Er versprach mir, mich am nächsten Tag anzurufen.
+c «Estoy cansada.» → Ana dijo que ___ cansada. | estaba | esté | estuviera # Presente wird Imperfecto.
+c «He perdido el móvil.» → Dijo que ___ el móvil. | había perdido | perdiera | perdería # Perfecto wird Pluscuamperfecto.
+c «Vendré el lunes.» → Dijo que ___ el lunes. | vendría | viniera | venga # Futuro wird Condicional.
+c «Cierra la puerta.» → Me dijo que ___ la puerta. | cerrara | cerraba | cerraría # Aufforderung: Subjuntivo.
+c «¿Tienes hambre?» → Me preguntó ___ tenía hambre. | si | que | qué # Ja-Nein-Frage: si.
+t «No sé nada.» → El ministro declaró que no ___ nada. (saber) | sabía # Presente wird Imperfecto.
+t «Llámame.» → Me pidió que lo ___. (llamar) | llamara / llamase # Aufforderung.
+t «Compraremos una casa.» → Dijeron que ___ una casa. (comprar) | comprarían # Futuro wird Condicional.
+t «¿Dónde vives?» → Quería saber dónde ___. (yo, vivir) | vivía # Indirekte Frage.
+f Me preguntó {que>si} quería ir con ellos. # Ja-Nein-Frage: si.
+f El médico me aconsejó que {dejé>dejara} de fumar. # Rat in der Vergangenheit: Imperfecto de subjuntivo.
+f Dijo que había estado en Cuba. # Richtig.
+d Sie sagte mir, ich solle warten. (decir, esperar) | Me dijo que esperara / Me dijo que esperase # Aufforderung in indirekter Rede.
+d Er fragte, wo der Bahnhof ist. (preguntar) | Preguntó dónde estaba la estación / Me preguntó dónde estaba la estación # Zeitverschiebung.
+
+## se-pasiva | B2 | Satzbau | man, Passiv und se
+R: **se + Verb** ersetzt deutsches „man“ und Passiv: *Se habla español. Se venden pisos.* Das Verb richtet sich nach der Sache.
+R: Bei Personen mit *a* bleibt es Singular: *Se busca a los testigos.*
+R: **ser + Partizip + por** ist schriftsprachlich und häufig in der Presse: *La ley fue aprobada por el Congreso.* Partizip angleichen!
+R: **estar + Partizip** beschreibt das Ergebnis: *La tienda está cerrada.*
+F: Gesprochenes Spanisch nimmt für „man“ auch *la gente*, *uno* oder die 3. Person Plural: *Dicen que…*
+B fr: *Se venden pisos* entspricht *on vend des appartements*.
+B ru: Wie *дом строится* mit *-ся*.
+E: En España se cena tarde. = In Spanien isst man spät zu Abend.
+c En esta tienda ___ libros usados. | se venden | se vende | venden se # Sache im Plural: Verb im Plural.
+c El cuadro ___ pintado por Goya en 1814. | fue | estuvo | hubo # Vorgangspassiv: ser.
+c En Argentina ___ mucha carne. | se come | se comen | come se # carne, Singular.
+c Las leyes fueron ___ por el Parlamento. | aprobadas | aprobado | aprobada # Partizip angleichen.
+c Cuando llegamos, el museo ya ___ cerrado. | estaba | era | fue # Ergebnis: estar.
+t ¿Cómo se ___ esta palabra? (escribir, presente) | escribe # Singular.
+t En el siglo XVI se ___ muchas iglesias. (construir, indefinido) | construyeron # Plural: iglesias.
+t El acuerdo fue ___ ayer. (firmar) | firmado # Passivpartizip.
+f Se {alquila>alquilan} habitaciones. # Plural: habitaciones.
+f La casa fue {construido>construida} en 1920. # Angleichung: feminin.
+f Se busca a los responsables. # Personen mit a: Singular, richtig.
+d Hier spricht man Russisch. | Aquí se habla ruso / Se habla ruso aquí # se + Singular.
+d Das Gesetz wurde 1978 verabschiedet. (aprobar) | La ley fue aprobada en 1978 / La ley se aprobó en 1978 / Se aprobó la ley en 1978 # Passiv oder se.
+
+## perifrasis | B2 | Verben | llevar haciendo, acabar de, volver a
+R: *llevar* + Gerundium: seit einer Dauer (*Llevo dos años viviendo aquí*). *seguir* + Gerundium: weiterhin.
+R: *acabar de* + Infinitiv: gerade eben. *dejar de*: aufhören. *volver a*: wieder. *ponerse a*: plötzlich anfangen. *soler*: gewöhnlich tun. *estar a punto de*: kurz davor sein.
+R: *llevar sin* + Infinitiv: seit … nicht: *Llevo un mes sin fumar.*
+R: *deber* ist Pflicht, *deber de* Vermutung; *tener que* Notwendigkeit; *hay que* „man muss“.
+B fr: *venir de faire* = *acabar de hacer*.
+B en: *I've been living here for two years* = *llevo dos años viviendo aquí*.
+E: Acabo de llegar y ya me he puesto a trabajar. = Ich bin gerade erst angekommen und habe schon angefangen zu arbeiten.
+c ___ tres horas esperando. | Llevo | Soy | Hago # Dauer bis jetzt: llevar + Gerundium.
+c El avión ___ de aterrizar, saldrán enseguida. | acaba | termina | empieza # Gerade eben: acabar de.
+c Mi padre ___ de fumar hace diez años. | dejó | acabó | volvió # Aufhören: dejar de.
+c No entendí el final, voy a ___ a ver la película. | volver | llevar | seguir # Noch einmal: volver a.
+c De repente el bebé ___ a llorar. | se puso | se hizo | se volvió # Plötzlicher Beginn: ponerse a.
+t ¿Sigues ___ en la misma empresa? (trabajar) | trabajando # seguir + Gerundium.
+t Llevo una semana sin ___ bien. (dormir) | dormir # llevar sin + Infinitiv.
+t Los domingos (nosotros) ___ comer paella. (soler, presente) | solemos # Gewohnheit.
+t Cuando me llamaste, estaba a punto de ___. (salir) | salir # Kurz davor: Infinitiv.
+f Llevo tres años {estudiar>estudiando} español. # llevar + Dauer + Gerundium.
+f Mi hermana sigue {a trabajar>trabajando} en el banco. # seguir + Gerundium.
+f Hay que reservar mesa. # Unpersönliche Notwendigkeit: richtig.
+d Ich habe ihn gerade gesehen. (acabar de) | Acabo de verlo / Lo acabo de ver / Acabo de verle / Le acabo de ver # acabar de + Infinitiv.
+d Ich lerne seit zwei Jahren Spanisch. (llevar, estudiar) | Llevo dos años estudiando español / Llevo estudiando español dos años # llevar + Gerundium.
